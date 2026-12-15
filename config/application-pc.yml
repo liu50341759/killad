@@ -1,0 +1,46 @@
+
+spring:
+  application:
+    name: ad-filters-subscriber
+  profiles:
+    active: prod
+
+logging:
+  file:
+    path: ./logs
+
+application:
+  config:
+    expected_quantity: 2200
+    fault_tolerance: 0.2
+    warn_limit: 6
+
+  rule:
+    remote:
+
+      # AWAvenue 国内广告规则
+      - name: AWAvenue Ads Rule
+        path: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
+
+      # 中文网站去 APP 下载提示及网页元素
+      - name: NoAppDownload
+        path: https://raw.githubusercontent.com/Noyllopa/NoAppDownload/master/NoAppDownload.txt
+
+    local: []
+
+  output:
+    file_header: |
+      [KillAd PC Ultimate]
+      ! Title: ${name}
+      ! Last Modified: ${date}
+      ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
+      ! Description: AdGuard Chrome Desktop China Filter
+
+    path: rule/pc
+
+    files:
+      all.txt:
+        - DOMAIN
+        - REGEX
+        - MODIFY
+        - HOSTS
