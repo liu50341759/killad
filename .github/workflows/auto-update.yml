@@ -28,31 +28,32 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           java-version: '21'
           distribution: 'temurin'
           cache: maven
 
-      - name: Prepare output directories
-        run: mkdir -p rule/android rule/pc
+      - name: Check Configuration Files
+        run: |
+          test -f config/application-android.yml
+          test -f config/application-pc.yml
+          mkdir -p rule/android rule/pc
 
-      # 第一次运行：生成 Android 规则
       - name: Generate Android Filters
-        run: >
-          mvn -B spring-boot:run
-          "-Dspring-boot.run.arguments=--spring.config.location=file:./config/application-android.yml"
+        env:
+          SPRING_CONFIG_LOCATION: file:./config/application-android.yml
+        run: mvn -B spring-boot:run
 
-      # 第二次运行：生成 PC 规则
       - name: Generate PC Filters
-        run: >
-          mvn -B spring-boot:run
-          "-Dspring-boot.run.arguments=--spring.config.location=file:./config/application-pc.yml"
+        env:
+          SPRING_CONFIG_LOCATION: file:./config/application-pc.yml
+        run: mvn -B spring-boot:run
 
       - name: Commit Changes
         id: commit
