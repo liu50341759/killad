@@ -1,0 +1,40 @@
+
+spring:
+  application:
+    name: ad-filters-subscriber
+  profiles:
+    active: prod
+
+logging:
+  file:
+    path: ./logs
+
+application:
+  config:
+    expected_quantity: 40000
+    fault_tolerance: 0.2
+    warn_limit: 6
+
+  rule:
+    remote:
+      - name: Cats-Team AdRules Lite
+        path: https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_lite.txt
+
+    local: []
+
+  output:
+    file_header: |
+      [KillAd Android]
+      ! Title: ${name}
+      ! Last Modified: ${date}
+      ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
+      ! Description: Optimized AdGuard Android China filter
+
+    path: rule/android
+
+    files:
+      all.txt:
+        - DOMAIN
+        - REGEX
+        - MODIFY
+        - HOSTS
