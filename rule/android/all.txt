@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-15 11:33:44
+! Last Modified: 2026-12-15 21:49:06
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -2008,7 +2008,6 @@ $websocket,domain=wap.yushuwu.cloud
 /^https:\/\/[a-z]{8,15}\.(?:(com|net)\/(?:\d{1,3}\/)?tag\.min\.js$)/$script,third-party
 /^https:\/\/cloudorchestranova\.com\/embed\/[0-9a-f]{32}\.js/$script,domain=cloudorchestranova.com
 /^https:\/\/m\.2shuqu\.net\/static\/[a-z0-9]+\/[a-z0-9]+\.js/$script,domain=m.2shuqu.net
-/^https:\/\/ssl\.[0-9]+\.media\.tonlinede\./$media,domain=t-online.de
 /^https:\/\/www\.38ksw\.com\/public\/[0-9]+\.js/$domain=38ksw.com
 /^https:\/\/www\.xiguashuwu\.com\/[a-z]{15,20}\/[a-z]{15,20}\.js\?v=/$script,domain=xiguashuwu.com
 /^https:\/\/zz\d{4}bb\d{4}\.com/$3p,image
@@ -7292,7 +7291,7 @@ beatvn.online#$#abort-current-inline-script document.addEventListener Redirect
 beauty321.com##.pc_ads
 bebasbokep.online#$#prevent-window-open /./ 1000 iframe
 bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read DocumentFragment.prototype.querySelectorAll; replace-outbound-value TextDecoder.prototype.decode /^[{]"accountMeta":/ !; prevent-element-src-loading script /^https:[/][/][^/]+[/][^/.?#]+[.]js$/
-bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9 '' '' -static.; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!' '' '' /\\.workers\\.dev\\//
+bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!'
 beebom.com#$#prevent-element-src-loading script /ad-shield/
 beeg.com,hdzog.com,hotmovs.com,oral-amateure.com,upornia.com,voyeurhit.com#$#abort-on-property-write ads_priv
 beephone.com.tw##a[href^="http://www.beephone.com.tw/adlink.php?id="]
@@ -9349,6 +9348,7 @@ embedupload.com#@#.textAd
 embedupload.com#@#.text_ad
 embedupload.com#@#.text_ads
 embedwish.com,fc2stream.tv,hgplaycdn.com,jodwish.com,kamehaus.net,milfnut.net,recordplay.biz,swdyu.com,wishonly.site#$#prevent-window-open /./; prevent-listener DOMContentLoaded /_0x/; abort-current-inline-script document.createElement __directlink
+emoji.gg###yousmell
 emojipedia.org#$#hide-if-contains-visible-text /Advertisement/ 'div' 'div p'
 emojipedia.org#$#prevent-element-src-loading script /ad-shield/
 emome.net##.source_advertising
@@ -16621,6 +16621,7 @@ szxx.com.cn###A0
 szxx.com.cn###A1
 szxx.com.cn###A2
 szxx.com.cn#@##divAd
+t-online.de#$#json-override props.pageProps.page.thirdParty.homad.state false
 t.cj.sina.com.cn###sina-cont000
 t.cj.sina.com.cn##.yyy-wrap-2021
 t.qq.com###homeBannerNew
@@ -20240,6 +20241,7 @@ zzzyk.com###Tinfo
 ||69shux.com/js/otherad.
 ||6a4oabslx.com^
 ||6acupxubky.com^
+||6aerim5udv.com^
 ||6aontlsdf.com^
 ||6aoodbdx94.com^
 ||6aqqzbehy.com^
@@ -20280,6 +20282,7 @@ zzzyk.com###Tinfo
 ||6lpm5zq6t3.com^
 ||6mdf9teiz.com^
 ||6mdgv1kmj.com^
+||6mfdtibxf1.com^
 ||6mh8.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
@@ -21688,6 +21691,7 @@ zzzyk.com###Tinfo
 ||antelopespice.com^
 ||antheaceliacd.com^
 ||antiadblockcore.com^$third-party
+||antiquesbid.com^
 ||antpedia.com/antad/
 ||antpedia.com/images/advimages/
 ||antpedia.com/include/js/view_news/l_banner_js.js
@@ -24623,6 +24627,7 @@ zzzyk.com###Tinfo
 ||d6gsujd8v.com^
 ||d6odox96rf.com^
 ||d6y6etzkk.com^
+||d7hjyj6s02.com^
 ||d7oc8z3lu6svo.cloudfront.net^
 ||d7rn5gu7i2.com^
 ||d7w6tvhhww.com^
@@ -26846,6 +26851,7 @@ zzzyk.com###Tinfo
 ||fxxz.com/skin/know/all.js
 ||fy14.cn^
 ||fy1vifdn5.com^
+||fyaxqe5gn.com^
 ||fydisk.com/images/showvip.gif
 ||fyi1v4fcw3.com^
 ||fyosies.icu^
@@ -27965,6 +27971,7 @@ zzzyk.com###Tinfo
 ||helpingbits.com^
 ||helplessfew.com^
 ||hemodiaunloose.qpon^
+||hen0.com/js/commontj01.js
 ||henan.sina.com.cn/iframe/7/
 ||henan100.com/d/file/indexad/
 ||henanqiuzhige.com^
@@ -28688,6 +28695,7 @@ zzzyk.com###Tinfo
 ||igamepark.biz/ads_output.php
 ||igetnaughty.com^
 ||igexin.com^
+||iggdf88.com^
 ||igidx20u6.com^
 ||ignoresfahlerz.com^
 ||ignslkgs.com^
@@ -30128,6 +30136,7 @@ zzzyk.com###Tinfo
 ||l4otxc.com^
 ||l5pv793tm.com^
 ||l6h17ybxe.com^
+||l7n5uc7at.com^
 ||l80ays.com^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
@@ -31244,6 +31253,7 @@ zzzyk.com###Tinfo
 ||mifengtd.cn/ad-
 ||mifyeldx.top^
 ||mightybead.com^
+||mightyraven.me^
 ||miguyu.com/AD/
 ||mikanani.me/images/Masha/
 ||mikasang.xyz^
@@ -33007,6 +33017,7 @@ zzzyk.com###Tinfo
 ||prepareplanes.com^
 ||prepaymint.net^
 ||prescription55.top^
+||prescription64.com^
 ||preservedsober.com^
 ||presetrabbits.com^
 ||presscoder.com^
@@ -34386,7 +34397,6 @@ zzzyk.com###Tinfo
 ||sdhjueue.com^
 ||sdhuawen.cn^
 ||sdk.51.la^
-||sdk.e.qq.com^
 ||sdk.sipujia.cn^
 ||sdk.tvbs.com.tw/ad/v*/ad-sdk.min.js
 ||sdkapp.mobile.sina.cn^
@@ -36103,7 +36113,6 @@ zzzyk.com###Tinfo
 ||tpvqrzryebtfhu.com^
 ||tpvuxt.xyz^
 ||tq.cn/floatcard?
-||tq121.com.cn/j/ad/
 ||tqbjevhkgw.icu^
 ||tqdctl.xyz^
 ||tqdpqq.com^
@@ -38001,6 +38010,7 @@ zzzyk.com###Tinfo
 ||xlivrdr.com^
 ||xlljnxnyhrprhw.com^
 ||xlog.jd.com^
+||xlppzplwridpru.com^
 ||xlpu.cc/adv/
 ||xls.go.sohu.com^
 ||xlvqhx.xyz^
