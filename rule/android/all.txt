@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-18 05:57:16
+! Last Modified: 2026-12-18 12:58:57
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -19011,6 +19011,7 @@ zzzyk.com###Tinfo
 ||0sxs.com/js/all.
 ||0tc1bdbgsm.com^
 ||0tkwnl1cw.com^
+||0tzyd4dq8c.com^
 ||0u9w05cxo.com^
 ||0v0qj9fnwf.top^
 ||0vidads.top^
@@ -21821,6 +21822,7 @@ zzzyk.com###Tinfo
 ||apsgo.com/go/
 ||aq0vs4ftni.com^
 ||aqc.gucheng.com^
+||aqcgskboy0.com^
 ||aqdy.net/js/banner.js
 ||aqdy.net/js/tj.js
 ||aqilk66444a.xyz^
@@ -25691,6 +25693,7 @@ zzzyk.com###Tinfo
 ||educity.cn/self_text/text_disp.aspx?id=
 ||eduizioq.com^
 ||edyr2ip7zg.com^
+||edyt1mcjm4.com^
 ||ee.shixunwang.net^
 ||ee021.com/Runtime/js/
 ||eedudwr.cn^
@@ -28993,6 +28996,7 @@ zzzyk.com###Tinfo
 ||intentiontrunkfundamental.com^
 ||intentlens.com^
 ||intercede77.com^
+||interesting44.com^
 ||interlinecustomroofingllc.com^$popup
 ||internalcondition.com^
 ||intimidatepropel.com^
@@ -32007,6 +32011,7 @@ zzzyk.com###Tinfo
 ||norexceptdrug.com^
 ||norimoncremes.com^
 ||norma-external-collect.meizu.com^
+||normally97.com^
 ||norsinceexactlyamongplait.com^
 ||northcookie.xyz^
 ||northwavepoint.com^
@@ -34486,6 +34491,7 @@ zzzyk.com###Tinfo
 ||seductive37.top^
 ||see.xxx/poppy/*.js^$domain=see.xxx
 ||seectech.cn/scm/ad/list
+||seedkeeping.com^
 ||seedscissors.com^
 ||seek68.cn/img/*.gif
 ||seekmyshop.com^
@@ -34506,6 +34512,7 @@ zzzyk.com###Tinfo
 ||semicircle59.com^
 ||semicticken.com^
 ||seminar87.com^
+||seminarhost.com^
 ||semuadisini.xyz^
 ||sender.contentjs.com^$popup
 ||sendingspire.com^
