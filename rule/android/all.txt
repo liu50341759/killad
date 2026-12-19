@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-19 19:49:39
+! Last Modified: 2026-12-20 00:53:40
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -35130,6 +35130,7 @@ zzzyk.com###Tinfo
 ||spatula93.top^
 ||spcode.baidu.com^
 ||specialbeanie.com^
+||specialflame.mobi^
 ||specialkayak.com^
 ||specialllama.com^
 ||specialscissors.com^
@@ -35505,6 +35506,7 @@ zzzyk.com###Tinfo
 ||suning.cn/javascript/sn_da/sa.js
 ||suning.cn^$domain=qianggou5.com
 ||suning.com/getCpcDatas?
+||sunnybasil.info^
 ||sunnybutton.me^
 ||sunnylinen.biz^
 ||sunnylinen.mobi^
