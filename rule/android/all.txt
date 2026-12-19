@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-19 05:49:42
+! Last Modified: 2026-12-19 12:52:44
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -31373,6 +31373,7 @@ zzzyk.com###Tinfo
 ||mixplays.com^
 ||miyushu.com^
 ||mj2fdb4kdq.com^
+||mjcnps2nd.com^
 ||mjf6aq4jua.com^
 ||mjpauup21.com^
 ||mjursnb.com^
