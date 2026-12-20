@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-20 19:56:05
+! Last Modified: 2026-12-21 05:24:37
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -19185,6 +19185,7 @@ zzzyk.com###Tinfo
 ||13afemc28.com^
 ||13hangpifa.com^
 ||13txt.net/js/ssgdd.
+||13ymospvsp.com^
 ||141.105.69.88/eticilbup/$image,subdocument,script
 ||141h.com/data/attachment/noblock/cf/
 ||148a0hqnen.com^
@@ -22908,6 +22909,7 @@ zzzyk.com###Tinfo
 ||bp8mct71pn.com^
 ||bphzzzguoqrnxu.com^
 ||bpimg.com/4851/19f7543667f26682.jpg
+||bpk4w2ulox.com^
 ||bpucmkg.com^
 ||bpztsxx.com^
 ||bqdzvl.xyz^
@@ -23359,6 +23361,7 @@ zzzyk.com###Tinfo
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefuldolls.com^
+||carefulorchid.com^
 ||carefulpearl.com^
 ||carefultiger.com^
 ||carefulwater.com^
@@ -24074,6 +24077,7 @@ zzzyk.com###Tinfo
 ||comedy34.com^
 ||comefromchina.com/images/128bestbuy
 ||cometaster.com^
+||cometbamboo.com^
 ||cometquote.com^
 ||comfortablecheese.com^
 ||comicbox.xyz/getAdsData
@@ -29489,6 +29493,7 @@ zzzyk.com###Tinfo
 ||jmcomic1.me/static/resources/lp.php
 ||jmcomic1.me/static/resources/old/images/AD/
 ||jmesxbe.icu^
+||jmg2fg667l.com^
 ||jmosl.com^
 ||jmr.nnxiant.cn^
 ||jmw.com.cn/m_v2/js/active.js
@@ -32611,6 +32616,7 @@ zzzyk.com###Tinfo
 ||parentpicture.com^
 ||parnett55.xyz^
 ||parodostaunter.qpon^
+||parrotclover.com^
 ||parrotflame.com^
 ||parrotforest.biz^
 ||parrotforest.info^
