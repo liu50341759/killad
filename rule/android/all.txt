@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-20 12:41:48
+! Last Modified: 2026-12-20 19:56:05
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -19,7 +19,7 @@
 ###ZAML
 ###Zi_ad_a_H
 ###\31 280_adv
-###__nuxt img[decoding="async"][loading="eager"][src^="data"]
+###__nuxt img[decoding="async"][loading="eager"][src*="gif"]
 ###aabl-container
 ###aafoot.top_box
 ###aafoot[class^="top_box"]
@@ -19873,6 +19873,7 @@ zzzyk.com###Tinfo
 ||4hf2saujov.com^
 ||4hfm8gfow.com^
 ||4hg1oddm34.com^
+||4hu.tv/json/i/*.json
 ||4hw.com.cn/js/common.js
 ||4i2q0y9wv.com^
 ||4ikj2pbeqb.com^
@@ -20572,6 +20573,7 @@ zzzyk.com###Tinfo
 ||8fdmj67f5e.com^
 ||8feichai.com^
 ||8fjklyd4os.com^
+||8ftw3tdxgs.com^
 ||8g0j.cn^
 ||8g2a7mifv.com^
 ||8gp4wjq3.com^
@@ -25386,6 +25388,7 @@ zzzyk.com###Tinfo
 ||ds.ruanwengfa.com^
 ||ds1.kaijia.com^
 ||ds8k3y2d5n.com^
+||dsaki8cere.com^
 ||dsbjdeh.cn^
 ||dsbt7.com^
 ||dshangyan.com/pc/advertising/
@@ -26291,6 +26294,7 @@ zzzyk.com###Tinfo
 ||familydoctor.com.cn/c/a/000/ggw_
 ||famineshilling.com^
 ||famorlymal.com^
+||famousazalea.com^
 ||famousrabbit.com^
 ||fancierregula.com^
 ||fancyactivity.com^
@@ -27273,6 +27277,7 @@ zzzyk.com###Tinfo
 ||gloriousbeef.com^
 ||gloriousberry.info^
 ||gloriousberry.pro^
+||gloriouscarpet.com^
 ||gloriouscottage.com^
 ||gloriousdenim.pro^
 ||glowinghoney.mobi^
@@ -30784,6 +30789,7 @@ zzzyk.com###Tinfo
 ||lu.sogoucdn.com^
 ||lu228.com/ajs/
 ||luciochen.cn^
+||luckycactus.pro^
 ||luckyorange.com^
 ||luckyshelf.com^
 ||lucroustoxcatl.com^
@@ -31991,6 +31997,7 @@ zzzyk.com###Tinfo
 ||nnm-club.ws/forum/docs/requests.js$script
 ||nnqc6d2kgn.com^
 ||nnqwe.xyz^
+||nnuc.cn^
 ||nnvx.cn^
 ||no1.168abc.net/upload/
 ||no4k35w6zy.com^
@@ -34147,6 +34154,7 @@ zzzyk.com###Tinfo
 ||rszkhn.xyz^
 ||rt36a6gqfk.com^
 ||rt5x78mhcq.com^
+||rt6zaunou7.com^
 ||rta4z4ncsl.com^
 ||rtb.julang.taobao.com^
 ||rtborp.xyz^
@@ -36760,6 +36768,7 @@ zzzyk.com###Tinfo
 ||usc8nll40.com^
 ||uscatherineaa.com^
 ||usefulblock.com^
+||usefulorchid.com^
 ||usefulotter.com^
 ||usefulscarf.com^
 ||usefulstar.com^
@@ -37327,6 +37336,7 @@ zzzyk.com###Tinfo
 ||warlessstarved.com^
 ||warmafterthought.com^
 ||warmbird.mobi^
+||warmflag.me^
 ||warmlyanti.com^
 ||warmrobin.com^
 ||warmsquare.top^
@@ -38331,7 +38341,6 @@ zzzyk.com###Tinfo
 ||y6a7ap3io3.com^
 ||y6p7022ep4.com^
 ||y74s.xyz^
-||y756n8wwt8.com^
 ||y84shrg6ui.com^
 ||y89fjgm3vc.com^
 ||y9oog9hyuo.com^
@@ -38552,7 +38561,6 @@ zzzyk.com###Tinfo
 ||youth.cn/images/c.js
 ||youth.cn/images/public_
 ||youth.cn/qwtf2015/
-||youtube.com/embed/wqLWTeNBEEQ?
 ||youtube.com/iframe_api$domain=nownews.com
 ||youtubee.top^
 ||youy14.com/js/tj.js
