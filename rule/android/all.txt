@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-21 05:24:37
+! Last Modified: 2026-12-21 13:11:44
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -21738,6 +21738,7 @@ zzzyk.com###Tinfo
 ||aoji.cn/static/js/pushadv.js
 ||aoji.cn/static/js/yiliao/ad_common.js
 ||aolusb.com/forever/
+||aop0xe8jy.com^
 ||aopytfhhfc.com^
 ||aoqinglv.cn^
 ||aorlpi.cn^
@@ -30157,6 +30158,7 @@ zzzyk.com###Tinfo
 ||kwn91x0jke.top^
 ||kwo-0115.cc^
 ||kwongwah.com.my/wp-content/plugins/dibs_engine/js/dibs_popup.js
+||kwyw3fg6o.com^
 ||kxcp365.com^
 ||kxd56.com/qq.js
 ||kxd56.com/tg.gif
@@ -31474,6 +31476,7 @@ zzzyk.com###Tinfo
 ||monsterjokes.com^
 ||monstermemes.com^
 ||monthlyhat.com^
+||monument33.com^
 ||moobtcnse.xyz^
 ||moon.ibytecdn.cn^
 ||moonbbs.com/data/attachment/portal/
@@ -34232,6 +34235,7 @@ zzzyk.com###Tinfo
 ||rwtzv9ehv.com^
 ||rx1iwebx2.com^
 ||rx7pi9v1x.com^
+||rxdvrdd7t.com^
 ||rxglmys.icu^
 ||rxi8jcy0aq.com^
 ||rxyggrq.cn^
