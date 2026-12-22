@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-22 08:21:00
+! Last Modified: 2026-12-22 21:50:02
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -7695,7 +7695,7 @@ budport.com.ua#$#abort-current-inline-script $ append
 buienalarm.nl#$#event-override message rewrite /_as_res/ data /_as_req$/ _as_res
 buienalarm.nl^$csp=script-src-attr 'none'
 bukaivip.com##img[onclick]
-buomtv.guru,phimsexhayx.com,animehay18.site,cliphot69.digital,phimsexmoi3xs.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyentj.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,mupsexphim.com,phim18hd.site,www.baprang2.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,ftscontent.com,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.limo,viet69vn.at,sexviet88z.org,www.sieutamphim.cloud,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
+buomtv.guru,phimhaysex.com,animehay18.site,cliphot69.digital,phimsexmoi3xs.net,damconuong.cafe,demo.14412882.com,doctruyen3qhub.co,dualeotruyentj.com,hentaivkl.pro,hhtq5.vip,qmanga.art,javtiful.com,luottruyen22.com,lxmanga.top,misskon.com,mupsexphim.com,phim18hd.site,www.baprang2.com,hotphimxxxhay.com,quatvn.here,sayhentai.cx,ftscontent.com,sexdiary.club,streamvl.top,truyenqqko.com,truyenvn.sbs,vevocloud.com,viet69.be,viet69vn.at,sexviet88z.org,www.sieutamphim.cloud,yurineko.*#$#abort-current-inline-script WebAssembly instantiate
 buonaporno.com#$#abort-current-inline-script document.querySelectorAll popMagic; abort-on-property-read popMagic;
 burze.dzis.net#@#.adsbygoogle
 businessinsider.in#?#div:-abp-has(> a[target="_self"][rel="nofollow,noindex"])
@@ -15838,6 +15838,7 @@ serverhd.eu##[id^="closeFrame"]
 seselah.com###video-ads
 setn.com###FBAnchor
 setn.com###aspnetForm > .rightFloat
+setn.com##+js(remove-node-text, script, GoogleADExecute)
 setn.com##.header-left-banner
 setn.com##.header-right-banner-b
 setn.com##.rightFloat
@@ -20409,6 +20410,7 @@ zzzyk.com###Tinfo
 ||78dm.net/acg_201*_1680
 ||78dm.net/channel/test?
 ||78land.com/js/fumeiti.js
+||78lrsb2ldo.com^
 ||79181531227.com^
 ||797sun.com/include/js/common_footer.
 ||7996epzfh.com^
@@ -23881,6 +23883,7 @@ zzzyk.com###Tinfo
 ||clcmdie.com^
 ||cleanerfoldopenly.com^
 ||cleanhaircut.com^
+||cleankettle.com^
 ||cleargarden.me^
 ||clearjersey.com^
 ||clearparcel.info^
@@ -24494,6 +24497,7 @@ zzzyk.com###Tinfo
 ||curiouscello.com^
 ||curiouschalk.com^
 ||curiousjeans.com^
+||curiouskayak.com^
 ||curiousmetal.com^
 ||curioussuccess.com^
 ||curl.islandglade.biz^
@@ -24756,7 +24760,6 @@ zzzyk.com###Tinfo
 ||damageddistance.com^
 ||damai.cn/phpstat/
 ||damdoor.com^
-||dammishgramper.com^
 ||dampdock.com^
 ||dan4irc1i.com^
 ||dancemistake.com^
@@ -25255,6 +25258,7 @@ zzzyk.com###Tinfo
 ||dodo8.com/template/*/images/g_js/
 ||doekknape.cfd^
 ||doethemydea.com^
+||dofmamonyj.icu^
 ||dofmwousyu.icu^
 ||dogbedscentral.com^
 ||dogcollarfavourbluff.com^
@@ -26045,6 +26049,7 @@ zzzyk.com###Tinfo
 ||ert.pengwenli.top^
 ||ertgbme.com^
 ||erty0yx.com^
+||eryngosseamrog.cyou^
 ||es3984.review/02_cn_ad/
 ||esa2j46dwf.com^
 ||esanciw.top^
@@ -28707,6 +28712,7 @@ zzzyk.com###Tinfo
 ||iemshbwfg.com^
 ||iemwbu.cn^
 ||iephrenhq.com^
+||if5m4go0d1.com^
 ||ifawj9hvvl.com^
 ||ifdvlh.cn^
 ||ifeng.com/a_if/
@@ -28915,6 +28921,7 @@ zzzyk.com###Tinfo
 ||imgwdyey.com^
 ||imgxr.com^$domain=xiuren.org
 ||imidesestreat.com^
+||imineguanare.com^
 ||imjll5rwuq.com^
 ||imjtv.cc^$3p
 ||imjtv.cc^$third-party
@@ -29545,6 +29552,7 @@ zzzyk.com###Tinfo
 ||joyfulharbor.com^
 ||joyouschalk.com^
 ||joyouscocoa.com^
+||joyouspatch.com^
 ||joyouspool.com^
 ||joyoussurprise.com^
 ||joyouszebra.info^
@@ -29781,6 +29789,7 @@ zzzyk.com###Tinfo
 ||jzxpxj.xyz^
 ||k04y9ezfjw.com^
 ||k06kldksi3.com^
+||k086c240xe.com^
 ||k0b9nwt6d.com^
 ||k0jw6qzyh.com^
 ||k0tdrkbhx.com^
@@ -30251,6 +30260,7 @@ zzzyk.com###Tinfo
 ||landlordspy.com^
 ||landslidegraphsystems.com^
 ||landwestern.com^
+||languestweezed.com^
 ||langxi.org/langxi/*900$image,object
 ||langya.cn/2014html/2014ad_
 ||langya.cn/2014html/ad/
@@ -30369,6 +30379,7 @@ zzzyk.com###Tinfo
 ||leopardmoss.com^
 ||leotard54.com^
 ||leparisien.fr/espace-securise/shield/read-article/*?fingerprint=
+||leperedverges.rest^
 ||lepidpomps.com^
 ||lequipe.fr/v6/js/popinVideo.js$script
 ||lessonsnetwork.com^
@@ -31362,6 +31373,7 @@ zzzyk.com###Tinfo
 ||mingieglossed.com^
 ||mingtians.top^
 ||minibilling.com^
+||minimum75.com^
 ||miniurls.co/Webservices/jsParseLinks.aspx$script,third-party
 ||miniurls.co/visitScript/$script,third-party
 ||minixiazai.com/others/all_soft.js
@@ -31600,6 +31612,7 @@ zzzyk.com###Tinfo
 ||mtmkfjbitxzlhijfcenx.top^
 ||mttpsy6666.cc^
 ||mu6m1.com^
+||muagcoqppa.com^
 ||muchenzhongguo.com^
 ||mucuslotos.com^
 ||muddledmemory.com^
@@ -32424,6 +32437,7 @@ zzzyk.com###Tinfo
 ||originblocks.com^
 ||orionember.com^
 ||orlcloop.com^
+||ormondhathor.com^
 ||orxsq.xyz^
 ||orzx.im/Document/recommend/flashpoint.html
 ||orzx.im/Document/union/
@@ -32499,7 +32513,6 @@ zzzyk.com###Tinfo
 ||owrkwilxbw.com^
 ||owvqpfbrrk.com^
 ||ox3e5wyy79.com^
-||oxbrakeax.com^
 ||oxfordlearnersdictionaries.com^$csp=script-src-attr 'none'
 ||oxidation83.com^
 ||oxidesearching.com^
@@ -33073,6 +33086,8 @@ zzzyk.com###Tinfo
 ||positivebrook.com^
 ||positivecello.com^
 ||positivefarm.me^
+||positivehill.org^
+||positivemarble.me^
 ||positivepalm.com^
 ||positivepond.com^
 ||possibleboats.com^
@@ -33907,6 +33922,7 @@ zzzyk.com###Tinfo
 ||rehabilitatereason.com^
 ||rehearsal55.top^
 ||rehemsamusias.com^
+||reindeeraspen.com^
 ||reindeermaple.biz^
 ||reindeermaple.mobi^
 ||reindeersea.com^
@@ -34582,7 +34598,6 @@ zzzyk.com###Tinfo
 ||seojiaoshi.cn/banner/
 ||seordl.cn^
 ||seowhy.com/ask/img/*gg
-||separatesort.com^
 ||sephreoqy.com^
 ||septanepoints.com^
 ||septierpranker.com^
@@ -36064,6 +36079,7 @@ zzzyk.com###Tinfo
 ||tireinside.com^
 ||tiresomethunder.com^
 ||tirexo.day^$csp=script-src 'self'
+||tishiyamallees.com^
 ||tisszhb.cn^
 ||titan007.com/ad/
 ||titan007.com/js/indexshow.
@@ -36733,7 +36749,6 @@ zzzyk.com###Tinfo
 ||unlesssecret.com^
 ||unlikebuck.com^
 ||unloadyourself.com^
-||unpinspect.com^
 ||unpkg.com/hjadu/
 ||unpkg.com/sejie
 ||unpkg.com^$badfilter
@@ -37375,6 +37390,7 @@ zzzyk.com###Tinfo
 ||warmafterthought.com^
 ||warmbird.mobi^
 ||warmflag.me^
+||warmiris.com^
 ||warmlyanti.com^
 ||warmrobin.com^
 ||warmsquare.top^
@@ -37564,6 +37580,7 @@ zzzyk.com###Tinfo
 ||wikiwhatwhere.com^
 ||wild-match.com^$domain=camwhores.tv
 ||wildcommittee.com^
+||willow-delta-cdn-10.workers.dev^
 ||willowplain.me^
 ||wilterloughs.com^
 ||wiltinfume.com^
@@ -38925,6 +38942,7 @@ zzzyk.com###Tinfo
 ||zesty-career.com^
 ||zestyalto.com^
 ||zestybass.com^
+||zestybrick.me^
 ||zestycreek.com^
 ||zestycrime.com^
 ||zestyhorizon.com^
