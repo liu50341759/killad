@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-23 06:55:12
+! Last Modified: 2026-12-23 13:45:57
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -29557,6 +29557,7 @@ zzzyk.com###Tinfo
 ||joviallysafely.com^
 ||joxgcqnnao.icu^
 ||joyfulharbor.com^
+||joyouscanoe.mobi^
 ||joyouschalk.com^
 ||joyouscocoa.com^
 ||joyouspatch.com^
@@ -30528,6 +30529,7 @@ zzzyk.com###Tinfo
 ||linyongming.top^
 ||lirdawkin.com^
 ||lishuaibin.cn^
+||literate35.com^
 ||littlecdn.com^
 ||littlesun.net^
 ||litv.tv/library/comscore/
@@ -31279,6 +31281,7 @@ zzzyk.com###Tinfo
 ||metal-bitcoin.com/js/scroll1.js$script
 ||metal-bitcoin.com/libs/check.js$script
 ||metalbold.com^
+||metalplain.me^
 ||metauniverse88.com^
 ||metaversemolecule.com^
 ||metawelcome.com^
@@ -32736,6 +32739,7 @@ zzzyk.com###Tinfo
 ||pdweigee.com^
 ||pdxdxl.xyz^
 ||pdxubxc.cn^
+||pdzbn1oe3.com^
 ||pdzzjz.icu^
 ||peacefulcello.com^
 ||peacefullimit.com^
@@ -37351,6 +37355,7 @@ zzzyk.com###Tinfo
 ||w8n97pkzn6.com^
 ||w97nv5ibv4.com^
 ||w9cvyte89.com^
+||w9ogmsbey.com^
 ||w9p70nort.com^
 ||wa.kuwo.cn/lyrics/img/kwgg/
 ||wackighuqaposf.com^
