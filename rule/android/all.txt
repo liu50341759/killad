@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-24 13:49:07
+! Last Modified: 2026-12-24 21:39:20
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -3093,6 +3093,8 @@ $websocket,domain=wap.yushuwu.cloud
 16888.com##.cardataclass
 168gamer.com,168gamer.net##.b_tad
 169bbs.com##.a_f
+169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
+169bbs.com##.wp[style="width:1200px;"]
 169bbs.com#$#hide-if-matches-xpath './/img[@style]/parent::a[contains(@href,"ads")]/ancestor::div[1]'
 16fan.com##.item-newad
 16rd.com###diy_ad_article_right IMG
@@ -20208,6 +20210,7 @@ zzzyk.com###Tinfo
 ||63007.com:82/haodxi.js
 ||637o.top^
 ||63ef.com^*.js
+||63wtvn4rt3.com^
 ||63ys.com/*/gct.js
 ||644446.com^
 ||64786087.xyz^
@@ -22721,6 +22724,7 @@ zzzyk.com###Tinfo
 ||blowlamp38.top^
 ||blowlamp65.com^
 ||blsenpg.cn^
+||bluebellpath.com^
 ||bluebellwillow.com^
 ||blueeyedblow.com^
 ||blueidea.com/js/ajs.js
@@ -22975,6 +22979,7 @@ zzzyk.com###Tinfo
 ||bruisedpaperworkmetre.com^
 ||brunchforher.com^
 ||brunettesir.com^
+||bs2c383zj3.com^
 ||bsanciv.top^
 ||bsbaswq.cn^
 ||bsdgjmy.com^
@@ -24207,6 +24212,7 @@ zzzyk.com###Tinfo
 ||copyrightaccesscontrols.com^
 ||copytweaks.com^
 ||copyvibes.com^
+||coralbrook.pro^
 ||coralcranes.com^
 ||coralrainbow.biz^
 ||coralreverie.com^
@@ -27074,6 +27080,7 @@ zzzyk.com###Tinfo
 ||gfblaghzk2.com^
 ||gfehmnq5e.com^
 ||gfh9j4wyub.com^
+||gfjfgl3cc6.com^
 ||gfnulonelb.com^
 ||gfrzzzx.cn^
 ||gfvk.cn^
@@ -27414,6 +27421,7 @@ zzzyk.com###Tinfo
 ||greatkitten.biz^
 ||greatlyamid.com^
 ||greatnumeric.com^
+||greatroad.me^
 ||grecingcloners.com^
 ||greedilyperky.com^
 ||greenet.cn^*_popu_$popup
@@ -33479,6 +33487,7 @@ zzzyk.com###Tinfo
 ||query50.com^
 ||questionate.com^
 ||quge66.com/jdjd/
+||quickangle.me^
 ||quicklyedit.com^
 ||quicksandear.com^
 ||quicktattoo.com^$domain=addictinggames.com|convertcase.net|coolmathgames.com|dailykos.com|danslescoulisses.com|deseret.com|eater.com|gamebanana.com|gameslantern.com|hayertv.com|icy-veins.com|knowyourmeme.com|prydwen.gg|sporcle.com|the-independent.com|wowhead.com|boredpanda.com|nj.com|theweathernetwork.com|wusa9.com|11alive.com|9news.com|kgw.com|denofgeek.com|ebaumsworld.com|weather.com|10tv.com|12news.com|13newsnow.com|13wmaz.com|arcwestmichigan.com|cbs19.tv|dailypassport.com|guideauto.com|historyfacts.com|kagstv.com|kare11.com|kcentv.com|khou.com|kiiitv.com|kvue.com|localmemphis.com|mediaite.com|myfoxzone.com|nbcsports.com|nightlife.ca|quizdaily.com|rocketcitynow.com|telemundoaustin.com|thv11.com|tonbarbier.com|wbir.com|wcnc.com|weareiowa.com|wfaa.com|wfmynews2.com|wgrz.com|wkyc.com|wltx.com|wnep.com|worddaily.com|wordgenius.com|wqad.com|wwltv.com
@@ -33602,6 +33611,7 @@ zzzyk.com###Tinfo
 ||rabbitquartz.com^
 ||rabc1.iteye.com^
 ||rabuagc.cn^
+||raccoonrain.com^
 ||rackcdn.com/htv/banners/$domain=hanime.tv
 ||rackforstorage.com^
 ||radarcatalystmomentumindustries.com^
@@ -33745,6 +33755,7 @@ zzzyk.com###Tinfo
 ||relapse37.com^
 ||relationrest.com^
 ||releasepath.com^
+||reliablecandle.com^
 ||reliablecrown.com^
 ||reliablelinen.com^
 ||reliableorange.com^
@@ -34496,6 +34507,7 @@ zzzyk.com###Tinfo
 ||shbear.com^*/ad/
 ||shboshbok.com^
 ||sheargovernor.com^
+||sheeptulip.com^
 ||sheeroop.com^
 ||shejiben.com/common/libs/layer.js
 ||shejiben.com/common/widgets/ui/*zb.js
@@ -36092,6 +36104,7 @@ zzzyk.com###Tinfo
 ||treatment11.top^
 ||treatoceans.com^
 ||trebleperfect.com^$3p
+||treedrizzle.me^
 ||treetopwynn.cfd^
 ||trektinyreproduce.com^
 ||tremendousearthquake.com^
@@ -36899,6 +36912,7 @@ zzzyk.com###Tinfo
 ||violetdrizzle.mobi^
 ||violettrail.info^
 ||violettrail.pro^
+||violetwood.me^
 ||violoncello21.top^
 ||vip.luanren.com/data/*.gif
 ||vip.ludu319.com^$3p
