@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-25 06:42:52
+! Last Modified: 2026-12-25 21:29:58
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -14723,6 +14723,8 @@ otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otomoto.*#?#[data-testid="financing-widget-simulator-entrypoint"]:has(span:has-text(reklama))
 otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-property-read Baxter.targeting.ad_title; override-property-read Baxter.targeting emptyObj;
 otzovik.com#$#abort-on-property-read Object.prototype.RtbBlockCreateWrapper
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 outlook.live.com##.N3k7EN5vRGTrONWBPg250
 outlook.live.com##.__Microsoft_Owa_MessageListAds_ListView_templates_cs_x
 outlook.live.com._6tqjFb_HmyQup_NPe6dhC
@@ -19441,6 +19443,7 @@ zzzyk.com###Tinfo
 ||223qu6jnqv.com^
 ||224oztn8dq.com^
 ||22eo9qlbpt.com^
+||22fd5ve0x.com^
 ||22n5xlc6n0.com^
 ||22qcvn8hq.com^
 ||22svkcdbyp.com^
@@ -23408,6 +23411,7 @@ zzzyk.com###Tinfo
 ||cautiousfloor.com^
 ||cavalcade86.com^
 ||cavecurtain.com^
+||caveheath.pro^
 ||cavemoss.me^
 ||caxjro6f0.com^
 ||cayosunhairs.com^
@@ -24223,6 +24227,7 @@ zzzyk.com###Tinfo
 ||coralreverie.com^
 ||corbedpeckers.com^
 ||corgibeachday.com^
+||corkdesert.com^
 ||corkpeak.com^
 ||corksadly.com^
 ||corkscrew33.com^
@@ -24240,6 +24245,7 @@ zzzyk.com###Tinfo
 ||cosmicsculptor.com^
 ||cosmosjackson.com^
 ||cosmosmountain.com^
+||cosmosstorm.pro^
 ||cosplaygalaxy.com^
 ||costumeoffers.com^
 ||costwinner.com^
@@ -24342,6 +24348,7 @@ zzzyk.com###Tinfo
 ||creative.141live.com/widgets/Spot/
 ||creative.myavlive.com^
 ||creativebloq.com^$csp=script-src-attr 'none'
+||creativebrass.org^
 ||creatorcherry.com^
 ||creatorpassenger.com^
 ||creatorsnote.com^
@@ -26271,6 +26278,7 @@ zzzyk.com###Tinfo
 ||fancydune.com^
 ||fancyotter.info^
 ||fancyotter.me^
+||fancyriver.me^
 ||fanegaswarman.com^
 ||fang.com/house/ajaxrequest/adverTlGet.
 ||fang99.com^*/advjs/
@@ -26401,6 +26409,7 @@ zzzyk.com###Tinfo
 ||fezjga8y1.com^
 ||ff.psd8.com^
 ||ff.qichetansuo.com^
+||ff9nqlpgk.com^
 ||ffdm*.cc/dd.js
 ||ffdm2.cc/ht_cpc.js
 ||ffmehcg.cn^
@@ -26595,6 +26604,7 @@ zzzyk.com###Tinfo
 ||folha.uol.com.br/folha/furniture/paywall/$xmlhttprequest
 ||folha.uol.com.br/folha/furniture/paywall/loader.js$script
 ||folha.uol.com.br/paywall/js/$script
+||folkwtunqa.icu^
 ||followborder.com^
 ||fond-appointment.com^
 ||fondleaegipan.shop^
@@ -27409,6 +27419,7 @@ zzzyk.com###Tinfo
 ||grassfedsalmon.com^
 ||grassmoss.com^
 ||grassviolet.com^
+||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
 ||gratefulfinch.com^
@@ -27969,6 +27980,7 @@ zzzyk.com###Tinfo
 ||helpfulbottle.com^
 ||helpfulbrass.com^
 ||helpfulbrush.com^
+||helpfuldrum.com^
 ||helpfulgate.com^
 ||helpfulmaple.com^
 ||helpfulmusic.biz^
@@ -28904,6 +28916,7 @@ zzzyk.com###Tinfo
 ||indusacta.com^
 ||indylhoppers.cfd^
 ||inequation23.com^
+||inevitable79.com^
 ||infamous-maximum.com^
 ||infamouscomer.com^
 ||infamousstream.com^
@@ -30682,6 +30695,7 @@ zzzyk.com###Tinfo
 ||lqjinx.xyz^
 ||lqvz7e4xa.com^
 ||lqweqk61qlih.click^
+||lrk5mekhb.com^
 ||lrlsrz.xyz^
 ||lrqpyhn.icu^
 ||lruqanolg.com^
@@ -31875,7 +31889,6 @@ zzzyk.com###Tinfo
 ||njdaily.cn/templates/njdaily2014/widget/njdaily-slideAds
 ||njdwxxyem.com^
 ||njogejt.icu^
-||njri9gn72.com^
 ||njtprv.xyz^
 ||njupt-sacc.com^
 ||njxzwh.com/pcsoft/statics/ycgg/
@@ -33764,6 +33777,7 @@ zzzyk.com###Tinfo
 ||relationrest.com^
 ||releasepath.com^
 ||reliablecandle.com^
+||reliablecherry.com^
 ||reliablecrown.com^
 ||reliablelinen.com^
 ||reliableorange.com^
@@ -33985,6 +33999,7 @@ zzzyk.com###Tinfo
 ||rorwdbuazjbxta.com^
 ||rosasyndic.com^
 ||roseincome.com^
+||rosespark.info^
 ||rotovator44.top^
 ||rottenray.com^
 ||rou.video/js/exo.js
@@ -34823,6 +34838,7 @@ zzzyk.com###Tinfo
 ||smoothcanoe.com^
 ||smoothglove.biz^
 ||smoothhmph.com^
+||smoothoyster.me^
 ||smoothrose.com^
 ||smqg05dab.com^
 ||smqzj.com/seo.js
@@ -36627,6 +36643,8 @@ zzzyk.com###Tinfo
 ||usc8nll40.com^
 ||uscatherineaa.com^
 ||usefulblock.com^
+||usefulgate.biz^
+||usefulmetal.com^
 ||usefulorchid.com^
 ||usefulotter.com^
 ||usefulscarf.com^
@@ -38833,6 +38851,7 @@ zzzyk.com###Tinfo
 ||zkmnpnt4xg.com^
 ||zkn5zg8on.com^
 ||zknqll.icu^
+||zks7bnif2.com^
 ||zlatobryuga.link^
 ||zlbcxr.xyz^
 ||zlclgzs.cn^
