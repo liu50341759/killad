@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-25 21:29:58
+! Last Modified: 2026-12-26 06:42:38
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -20311,6 +20311,7 @@ zzzyk.com###Tinfo
 ||6mh8.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
+||6mwc5wtep.com^
 ||6n2443d64.com^
 ||6n528aywi9.com^
 ||6o04ylee62.com^
@@ -21193,6 +21194,7 @@ zzzyk.com###Tinfo
 ||adorableplate.me^
 ||adorableplate.org^
 ||adorableplate.pro^
+||adorablewillow.pro^
 ||adotone.com^$3p
 ||adp.cnki.net^
 ||adp.cnool.net^
@@ -22492,6 +22494,7 @@ zzzyk.com###Tinfo
 ||become.songche.net^
 ||bedimmilvago.click^
 ||bedlessresizes.com^
+||bedoltcopple.com^
 ||bedrapiona.com^
 ||bedsberry.com^
 ||bedwlzqwkxpzfc.com^
@@ -22504,6 +22507,7 @@ zzzyk.com###Tinfo
 ||beginnerpancake.com^
 ||begluctahua.com^
 ||begonia20.com^
+||begreendiduce.cfd^
 ||beigekismat.com^
 ||beijing-air.com/images/a/j
 ||beijing.buzhi5.com^
@@ -22953,6 +22957,7 @@ zzzyk.com###Tinfo
 ||bridgetnbe.com^
 ||briefcase95.com^
 ||briefstem.com^
+||brightanimal.me^
 ||brightborder.me^
 ||brightborder.org^
 ||brightcoral.biz^
@@ -24032,6 +24037,7 @@ zzzyk.com###Tinfo
 ||coleurwenchow.com^
 ||collector.dcdn.baidu.com^
 ||collegepre.net^
+||collidefungusshutter.com^
 ||coloradoserves.com^
 ||colordownbye.com^
 ||colorfulafterthought.com^
@@ -24532,7 +24538,6 @@ zzzyk.com###Tinfo
 ||cyhbrjf.cn^
 ||cylinder35.top^
 ||cypcb.net^
-||cyprussimagre.com^
 ||cyq3noz.icu^
 ||cyq8vqq9s.com^
 ||cyu6bl939o.com^
@@ -26106,6 +26111,7 @@ zzzyk.com###Tinfo
 ||examplescug.com^
 ||exampleshake.com^
 ||excelhome.net/js/banner-
+||excellentalto.com^
 ||excellentankle.com^
 ||excellentbadge.pro^
 ||excellentrobin.com^
@@ -26806,6 +26812,7 @@ zzzyk.com###Tinfo
 ||funnyangle.pro^
 ||funnycocoa.biz^
 ||funnycocoa.info^
+||funnyfern.com^
 ||funoverbored.com^
 ||funoverflow.com^
 ||funshipin.com/v1/js/footerhongbao.js
@@ -28010,6 +28017,7 @@ zzzyk.com###Tinfo
 ||herogame.com^$subdocument,domain=gamer.com.tw
 ||heroinepro.com^
 ||heronbranch.biz^
+||heronrainbow.com^
 ||heshun365.cn^
 ||hesramfi.com^
 ||hestherchiffer.com^
@@ -32310,7 +32318,6 @@ zzzyk.com###Tinfo
 ||originblocks.com^
 ||orionember.com^
 ||orlcloop.com^
-||ormondhathor.com^
 ||orxsq.xyz^
 ||orzx.im/Document/recommend/flashpoint.html
 ||orzx.im/Document/union/
@@ -32550,6 +32557,7 @@ zzzyk.com###Tinfo
 ||pbeldhnbk.com^
 ||pbmp.ali213.net/js/
 ||pbo8y8igrp.com^
+||pbopfayp3.com^
 ||pbtsjh.xyz^
 ||pc-util.gamersky.com^
 ||pc6.com/img/
@@ -32987,6 +32995,7 @@ zzzyk.com###Tinfo
 ||practitioner23.com^
 ||prankubg.com^
 ||prdohgp.cn^
+||prebidpici.com^
 ||precisear.com^
 ||predictplate.com^
 ||predominantadmittancerustle.com^
@@ -34337,6 +34346,7 @@ zzzyk.com###Tinfo
 ||script-bd.baixing.net^
 ||script.wikia.nocookie.net/fandom-ae-assets/odyssey/ad-engine/$script,domain=fandom.com
 ||scriptcat.org/api/*/advertise?
+||scrivantath.com^
 ||scrivencaccias.com^
 ||scrollpushyfar.com^
 ||scrollservice.com^
@@ -34435,6 +34445,7 @@ zzzyk.com###Tinfo
 ||seojiaoshi.cn/banner/
 ||seordl.cn^
 ||seowhy.com/ask/img/*gg
+||separatesort.com^
 ||sephreoqy.com^
 ||septanepoints.com^
 ||septierpranker.com^
@@ -35406,6 +35417,7 @@ zzzyk.com###Tinfo
 ||suning.com/getCpcDatas?
 ||sunnybasil.info^
 ||sunnybutton.me^
+||sunnycherry.com^
 ||sunnylinen.biz^
 ||sunnylinen.mobi^
 ||sunofbeaches.com/ast/assistant/ad-item/
@@ -36788,6 +36800,7 @@ zzzyk.com###Tinfo
 ||varvesstekan.com^
 ||vast.doublemax.net/adserver/vast.xml$script,xhr,other,redirect=noopvast-2.0
 ||vaudeville44.top^
+||vault-marble-cdn-95.workers.dev^
 ||vauu8z77p.com^
 ||vaxgyly.cn^
 ||vazhno.ru/cdn-cgi/apps/head/*.js
@@ -37331,6 +37344,7 @@ zzzyk.com###Tinfo
 ||wh2mu9uj5f.com^
 ||wh4fd7x7or.com^
 ||whackyvidz.com/visitScript/$script,third-party
+||whalebrook.me^
 ||whaledrizzle.com^
 ||whathifi.com^$csp=script-src-attr 'none'
 ||whatinstancedeck.com^
@@ -37538,6 +37552,7 @@ zzzyk.com###Tinfo
 ||wrpsouf.cn^
 ||wrsy5mdrj1.com^
 ||wrth.cn^
+||wrybillacca.com^
 ||wsa1ov5uo.com^
 ||wsacjdg.cn^
 ||wsbjknoa.com^
