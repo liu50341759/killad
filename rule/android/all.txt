@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-26 13:34:59
+! Last Modified: 2026-12-26 20:48:29
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -19865,6 +19865,7 @@ zzzyk.com###Tinfo
 ||4d9f09z8c.com^
 ||4dyt.cn^
 ||4e0jpheoi1.com^
+||4ejx0m68ka.com^
 ||4etsr.xyz^
 ||4eyn3s9wj.com^
 ||4f1z98lfk.com^
@@ -21301,6 +21302,7 @@ zzzyk.com###Tinfo
 ||afghansmistral.com^
 ||afgp10l.com^
 ||afk3rs.xyz^
+||afkfolvy.cn^
 ||afocus.com.cn/s?
 ||aforearound.com^
 ||aforenowpear.com^
@@ -21533,6 +21535,7 @@ zzzyk.com###Tinfo
 ||aliveharbor.me^
 ||alivelinen.com^
 ||aliveorchid.com^
+||alivequail.com^
 ||aliverock.pro^
 ||alixixi.com/adsview/
 ||aliyun.cdn.chengzilte.top^
@@ -22036,6 +22039,7 @@ zzzyk.com###Tinfo
 ||awcecrod.com^
 ||awdc6.com^
 ||awej1m7rwu.com^
+||awesomedahlia.com^
 ||awesomemusic.org^
 ||awesomeoval.info^
 ||awesomeoval.me^
@@ -22153,6 +22157,7 @@ zzzyk.com###Tinfo
 ||badgerabbit.com^
 ||badgerflower.mobi^
 ||badgerflower.pro^
+||badgerrose.me^
 ||badgertulip.com^
 ||badgevolcano.com^
 ||badmintoncn.com/cbo_include/js/cboaaa.js
@@ -22824,6 +22829,7 @@ zzzyk.com###Tinfo
 ||bonjourands.com^
 ||bonnockconsul.com^
 ||bonsaidahlia.com^
+||bonsaidrizzle.info^
 ||bonuscomplex.com^
 ||boodper.com^
 ||boohoonor.com^
@@ -24743,6 +24749,7 @@ zzzyk.com###Tinfo
 ||dalkawe.com^
 ||dalld.xyz^
 ||dalmfn.xyz^
+||dalrltdnc6.com^
 ||damagedadvice.com^
 ||damageddistance.com^
 ||damai.cn/phpstat/
@@ -27938,6 +27945,7 @@ zzzyk.com###Tinfo
 ||healflowers.com^
 ||healthylark.biz^
 ||healthylark.info^
+||healthypapaya.pro^
 ||hearinglizards.com^
 ||heartbreakingmind.com^
 ||hearthow.com^
@@ -31637,6 +31645,7 @@ zzzyk.com###Tinfo
 ||mzb60mu3z7.com^
 ||mzhhdn.com/hongbao.jpg
 ||mzqf1.com^
+||mzt92iv8dt.com^
 ||mzuwfvo2e.com^
 ||mzxvib.com^
 ||mzya5718.xyz^
@@ -32170,6 +32179,7 @@ zzzyk.com###Tinfo
 ||ohlanaizn.com^
 ||ohoyao.com^
 ||oi9rp7.online^
+||oibpawormg.com^
 ||oiewpw.com^
 ||oifyeldk.top^
 ||oijmds.com^
@@ -32392,6 +32402,7 @@ zzzyk.com###Tinfo
 ||owltulip.com^
 ||owlunimmvn.com^
 ||ownbricks.com^
+||owpey1jjvm.com^
 ||owqbirykia.com^
 ||owrkwilxbw.com^
 ||owvqpfbrrk.com^
@@ -37281,6 +37292,7 @@ zzzyk.com###Tinfo
 ||weather36.com^
 ||weatherbytes.net^
 ||weathercn.com/m_mobile/ad_image/
+||weatherfern.pro^
 ||weatherpush.net^
 ||web.51fishplace.com^$3p
 ||web.900.la^
