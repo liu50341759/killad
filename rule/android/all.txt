@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-26 20:48:29
+! Last Modified: 2026-12-27 05:38:17
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -22276,6 +22276,7 @@ zzzyk.com###Tinfo
 ||bajielm.com^
 ||bakrathtfa.com^
 ||balanceddesert.com^
+||balancedgalaxy.com^
 ||balancedpasta.info^
 ||balancedtrail.pro^
 ||balanicextreat.com^
@@ -22939,6 +22940,7 @@ zzzyk.com###Tinfo
 ||bravecoral.com^
 ||bravefork.com^
 ||bravejersey.mobi^
+||bravezebra.pro^
 ||brazilprocyon.com^
 ||brb3mb25zg.com^
 ||breadbalance.com^
@@ -23353,6 +23355,7 @@ zzzyk.com###Tinfo
 ||cardmethod.com^
 ||careers.hotjar.com^
 ||carefulbasket.com^
+||carefulbasket.mobi^
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefuldolls.com^
@@ -23884,6 +23887,7 @@ zzzyk.com###Tinfo
 ||cleverbasin.com^
 ||cleverdonut.biz^
 ||cleverdonut.pro^
+||cleverflame.pro^
 ||click.googleanalytics.com^
 ||click.oneplus.cn^
 ||click.taobao.com^$popup,domain=steamcn.com
@@ -23919,6 +23923,7 @@ zzzyk.com###Tinfo
 ||cloudybarn.com^
 ||cloudylemon.pro^
 ||cloudylinen.biz^
+||cloudypasta.info^
 ||cloutypartim.com^
 ||cls.cn/v2/web/ad?
 ||clubic.com/assets/js/6f34f4c.js$script
@@ -26271,6 +26276,7 @@ zzzyk.com###Tinfo
 ||falcon.pixnet.net/ad/
 ||falconcave.com^
 ||falcondrizzle.mobi^
+||falconnight.com^
 ||fallaciousfifth.com^
 ||faloo.com/ou/site/
 ||falsarywaybung.com^
@@ -27432,6 +27438,7 @@ zzzyk.com###Tinfo
 ||grandfatherguitar.com^
 ||grandkingdom.com^
 ||grandmatootsy.com^
+||grandzebra.me^
 ||granlite.com^
 ||grassfedsalmon.com^
 ||grassmoss.com^
@@ -27439,6 +27446,7 @@ zzzyk.com###Tinfo
 ||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
+||gratefuldonut.me^
 ||gratefulfinch.com^
 ||gratefulhill.biz^
 ||gratefulmeadow.info^
@@ -27452,6 +27460,7 @@ zzzyk.com###Tinfo
 ||greasegarden.com^
 ||greasysquare.com^
 ||greatboard.info^
+||greatcello.com^
 ||greatchime.mobi^
 ||greatkitten.biz^
 ||greatlyamid.com^
@@ -27841,7 +27850,6 @@ zzzyk.com###Tinfo
 ||haoqu99.com/d/haoqu/haoqu
 ||haosf.com/kan.htm
 ||haoweb.top^
-||haowenwang.com/js/Header.js
 ||haoxianggou.xyz/?from=$popup,3p
 ||haoxxoo.com/player/ad.html
 ||haoxxwang.com^$3p
@@ -29496,6 +29504,7 @@ zzzyk.com###Tinfo
 ||jokeconnate.com^
 ||jokerlulm.com^
 ||jollybelt.pro^
+||jollymarble.com^
 ||jollypine.biz^
 ||jollyspring.com^
 ||jollytestpartying.com^
@@ -34240,6 +34249,7 @@ zzzyk.com###Tinfo
 ||sahqoo.com^
 ||saitef.cn^
 ||saladfuel.com^
+||salmonearth.com^
 ||salmonfin.com^
 ||salsacartel.com^
 ||saltsacademy.com^
@@ -35052,6 +35062,7 @@ zzzyk.com###Tinfo
 ||sparkbeach.me^
 ||sparkgoal.com^
 ||sparklingshelf.com^
+||sparksunset.org^
 ||sparoidgeneal.com^
 ||spathalwayward.com^
 ||spatula93.top^
@@ -36261,6 +36272,7 @@ zzzyk.com###Tinfo
 ||tui56.com/guanggao*.html
 ||tuicool.com/images/upload/aliyun
 ||tuisong.baidu.com^
+||tulipmaple.com^
 ||tulipstone.biz^
 ||tulipstone.info^
 ||tumbleicicle.com^
@@ -37275,6 +37287,7 @@ zzzyk.com###Tinfo
 ||wcanj.com/2345/
 ||wcdc5.com^
 ||wcehko.juankh.com^
+||wckotr.com^
 ||wcu79k85a.com^
 ||wcv68kw.com^
 ||wcx3gf.site^
@@ -37516,6 +37529,7 @@ zzzyk.com###Tinfo
 ||wonderhsjnsd.com^
 ||wondering12.com^
 ||wondermakings.com^
+||woodcomet.com^
 ||woodfrost.info^
 ||woodsunset.com^
 ||woodsytenline.com^
@@ -38049,6 +38063,7 @@ zzzyk.com###Tinfo
 ||xnzxeu.com^
 ||xo2ra1fu7.com^
 ||xo60kab7yv.com^
+||xoafgponwe.icu^
 ||xokcaxw.cn^
 ||xolerkr.cn^
 ||xonlines.com/upload/gg/
