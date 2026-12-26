@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-26 06:42:38
+! Last Modified: 2026-12-26 13:34:59
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -20686,6 +20686,7 @@ zzzyk.com###Tinfo
 ||956uhpwsk.com^
 ||95d684gnf.com^
 ||95ktftpt6.com^
+||95m7senopw.com^
 ||9613gwqee.com^
 ||962.net/show/all.js
 ||962.net/show/all_$script
@@ -20799,6 +20800,7 @@ zzzyk.com###Tinfo
 ||9wkvbvm90.com^
 ||9xf9qkz5.com^
 ||9xxne23lm.com^
+||9xya5lr3o.com^
 ||9ya.net/con/ad
 ||9ye.com/Files/Editor/ad/
 ||9yspkomgq.com^
@@ -23868,6 +23870,7 @@ zzzyk.com###Tinfo
 ||cleankettle.com^
 ||cleargarden.me^
 ||clearjersey.com^
+||clearkayak.me^
 ||clearparcel.info^
 ||clearparcel.me^
 ||clearparcel.pro^
@@ -28078,6 +28081,7 @@ zzzyk.com###Tinfo
 ||hhff111222.com^
 ||hhplayer.com/cdn/fb.js
 ||hhttm.top^
+||hhv2yvch1v.com^
 ||hi.xiunm.cn^
 ||hi.xiunm.com^
 ||hi2gmx3e1.com^
@@ -28211,6 +28215,7 @@ zzzyk.com###Tinfo
 ||hondauntinctseggard.cfd^
 ||honestlysweetly.com^
 ||honeybulb.com^
+||honeymoon25.com^
 ||hongfachn.com^
 ||honglingjin.co.uk/wp-content/uploads/*-Homepage-Takeover-BG-
 ||hongmao39.top^

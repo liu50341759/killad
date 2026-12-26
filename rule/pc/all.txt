@@ -1,6 +1,6 @@
 [KillAd PC Ultimate]
 ! Title: all.txt
-! Last Modified: 2026-12-26 06:42:44
+! Last Modified: 2026-12-26 13:35:04
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: AdGuard Chrome Desktop China Filter
 
@@ -970,23 +970,23 @@
 ||zjres-ad.kajicam.com^
 ||zxid-m.mobileservice.cn^
 ||1rtb.com^
+12306.cn##li.menu-item:nth-of-type(3) > .menu-hd
 ||a.market.xiaomi.com^
+163.com##.newsapp-qrcode
 ||adintl.cn^
+163.com##.ns_side_qrcode
+163.com##.ntes-nav-mobile-title
 ||adx.adwangmai.com^
+163.com##.js-open-app
 ||ubixioe.com^
+163.com##.m-download
+163.com##.s-openApp
 ||vlion.cn^
 ||yfanads.com^
 *-ad.sm.cn*
 *-ad.video.yximgs.com*
 *-ad.wtzw.com*
 *-be-pack-sign.pglstatp-toutiao.com*
-12306.cn##li.menu-item:nth-of-type(3) > .menu-hd
-163.com##.newsapp-qrcode
-163.com##.ns_side_qrcode
-163.com##.ntes-nav-mobile-title
-163.com##.js-open-app
-163.com##.m-download
-163.com##.s-openApp
 3g.163.com#?#article.card-type-news.news-card:-abp-contains(打开APP)
 3g.163.com##.big_boom
 3g.163.com##.bottom.widget-slider-article.widget-slider
