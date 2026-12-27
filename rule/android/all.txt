@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-27 20:59:20
+! Last Modified: 2026-12-28 06:02:36
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -21186,6 +21186,7 @@ zzzyk.com###Tinfo
 ||adorablebonnet.biz^
 ||adorablecheese.org^
 ||adorableflag.com^
+||adorablemitten.pro^
 ||adorableorchid.com^
 ||adorableplate.me^
 ||adorableplate.org^
@@ -21404,6 +21405,7 @@ zzzyk.com###Tinfo
 ||airsick32.com^
 ||airyfalcon.info^
 ||airygarden.com^
+||airymanta.com^
 ||airyorchid.com^
 ||airypotato.me^
 ||airypotato.org^
@@ -22873,6 +22875,7 @@ zzzyk.com###Tinfo
 ||bouncybowl.info^
 ||bouncycircle.biz^
 ||bouncyflame.com^
+||bouncyhoney.mobi^
 ||bouncykayak.com^
 ||bouncymango.com^
 ||bouncyproperty.com^
@@ -23571,6 +23574,7 @@ zzzyk.com###Tinfo
 ||certaincactus.com^
 ||certainchair.com^
 ||certainlyyum.com^
+||certainmarble.com^
 ||certainmoss.com^
 ||certainpapaya.pro^
 ||certainradish.com^
@@ -26126,6 +26130,7 @@ zzzyk.com###Tinfo
 ||excellentalto.com^
 ||excellentankle.com^
 ||excellentbadge.pro^
+||excellentlion.mobi^
 ||excellentrobin.com^
 ||excellentwave.me^
 ||exceptlone.com^
@@ -27951,6 +27956,7 @@ zzzyk.com###Tinfo
 ||healflowers.com^
 ||healthylark.biz^
 ||healthylark.info^
+||healthyoyster.pro^
 ||healthypapaya.pro^
 ||hearinglizards.com^
 ||heartbreakingmind.com^
@@ -31038,6 +31044,7 @@ zzzyk.com###Tinfo
 ||marble-delta-cdn-51.workers.dev^
 ||marblediscussion.com^
 ||marblemoon.info^
+||marblemoon.pro^
 ||marblemoss.info^
 ||marginoboles.com^
 ||margueritenice.com^
@@ -31052,6 +31059,7 @@ zzzyk.com###Tinfo
 ||market.duowan.com^
 ||marketspiders.com^
 ||marlowdocs.website^
+||marmotcave.com^
 ||marmotwillow.me^
 ||marmotwillow.org^
 ||marmotwind.com^
@@ -31523,6 +31531,7 @@ zzzyk.com###Tinfo
 ||msg3zn5w9.com^
 ||msite.baidu.com^
 ||msn5vg8em.com^
+||msrg1wh3k.com^
 ||mssdhde.cn^
 ||mssdk.volces.com^
 ||mssjxgfk.gos.autoplus.fr^$script
@@ -33997,6 +34006,7 @@ zzzyk.com###Tinfo
 ||rlr1ubj9u.com^
 ||rltwz2cmo.com^
 ||rlvyrr.icu^
+||rm6e90ktz.com^
 ||rmhfrtnd.com^$3p
 ||rmhfrtnd.com^$third-party
 ||rmt827wgr.com^
@@ -36788,6 +36798,7 @@ zzzyk.com###Tinfo
 ||v1.phb123.com^
 ||v1.taksh.cn^
 ||v1.wphonelife.com^
+||v15j7fju9.com^
 ||v1gyb.xyz^
 ||v2.dakang-energy.com^
 ||v2.gdt.qq.com^
@@ -37580,6 +37591,7 @@ zzzyk.com###Tinfo
 ||wpsxwkz.com^
 ||wpwpquse.cn^
 ||wq26xa0tr.com^
+||wq8rvjdy7.com^
 ||wqdro6us.icu^
 ||wqnggnse.fun^
 ||wqshui.com^
