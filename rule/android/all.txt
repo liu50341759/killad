@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-27 13:26:40
+! Last Modified: 2026-12-27 20:59:20
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -309,6 +309,7 @@
 ###windlocation
 ###wp > .V-video-float
 ###wp > .V-videoFloat
+###wrapA .ad-banner
 ###wrapperBlocker
 ###xinnxi
 ###xqad
@@ -1326,7 +1327,6 @@
 ##a[href^="javascript:gl012"] + img
 ##a[id][href*="/?aff="]
 ##a[id][href*="/?register="]
-##a[onclick$="'clicked', 'ad');"]
 ##a[onclick*="/dasp.php?a="]
 ##a[onclick*="open"] > img[src*=".dailygn.com/"]
 ##a[onclick*="棋牌"]
@@ -2369,13 +2369,6 @@ $websocket,domain=wap.yushuwu.cloud
 /images/bettilt*.png^$domain=pobre.wtf
 /images/content/1436/*$domain=chineseinla.com
 /images/friend/*.webp?$domain=pornbest.org|pornlulu.com
-/images/masha*.gif
-/images/masha*.png
-/images/mobileads*.jpg
-/images/segucrwj*.gif
-/images/segucrwj*.jpg
-/images/sgcrwj*.gif
-/images/sgcrwj*.jpg
 /images/ta1234.js
 /img.akubebas.com^$image,script,domain=indoxx1.show
 /img/91/*_1280_
@@ -19353,6 +19346,7 @@ zzzyk.com###Tinfo
 ||1k2uh20wr.com^
 ||1kanz.cn^
 ||1kb5alcna8.com^
+||1kbo6pgdp.com^
 ||1ketang.com/Runtime/js/play
 ||1ko8eg0c4.com^
 ||1l1.cc^
@@ -20327,7 +20321,6 @@ zzzyk.com###Tinfo
 ||6park.com/parks/$script
 ||6park.com^$subdocument,badfilter
 ||6play.fr/assets/js/vendors-3600848c1f.js$script
-||6pmdcigfjy.com^
 ||6px1vsaq0h.com^
 ||6q77vsjez1.com^
 ||6qcvth5fb.com^
@@ -21412,6 +21405,8 @@ zzzyk.com###Tinfo
 ||airyfalcon.info^
 ||airygarden.com^
 ||airyorchid.com^
+||airypotato.me^
+||airypotato.org^
 ||airyturtle.me^
 ||aisixiang.com/images/*-20
 ||aisnj.cn^
@@ -23294,6 +23289,7 @@ zzzyk.com###Tinfo
 ||calmcactus.com^
 ||calmcactus.pro^
 ||calmjacket.com^
+||calmorchid.info^
 ||calmstudent.com^
 ||calypsocapsule.com^
 ||calyxesdefames.com^
@@ -24916,6 +24912,7 @@ zzzyk.com###Tinfo
 ||delivery.speee-ad.jp^$domain=nikkansports.com
 ||delivery.wasu.cn^
 ||dell.com^$domain=kmh001.com
+||dellwisping.com^
 ||deltafault.com^
 ||deluxecrate.com^
 ||demaxiya.com/v4/dd/
@@ -26731,6 +26728,7 @@ zzzyk.com###Tinfo
 ||freezingbuilding.com^
 ||frequentflesh.com^
 ||freshacceleronparalleldynamics.net^
+||freshalpaca.com^
 ||freshcoffee.info^
 ||freshcoffee.pro^
 ||freshet40.top^
@@ -28032,6 +28030,7 @@ zzzyk.com###Tinfo
 ||heoddikvdm.com^
 ||heparinspirol.com^
 ||heptagon54.com^
+||heqghz3kw.com^
 ||herculean57.com^
 ||herogame.com^$subdocument,domain=gamer.com.tw
 ||heroinepro.com^
@@ -28136,6 +28135,7 @@ zzzyk.com###Tinfo
 ||histats.com^$third-party
 ||histock.tw/ad/
 ||histogram33.com^
+||historical18.com^
 ||historicalbeam.com^
 ||historytrade.com^
 ||hitime5.com/skin/css/*.js
@@ -30523,6 +30523,7 @@ zzzyk.com###Tinfo
 ||ll.hudong.com^
 ||ll.ibiqiuge.com/m.js
 ||ll4d0puaa2.com^
+||llamabamboo.pro^
 ||llaxl.com^
 ||llc9tfy4r.com^
 ||lle6t62id.com^
@@ -31036,6 +31037,7 @@ zzzyk.com###Tinfo
 ||maraywreath.com^
 ||marble-delta-cdn-51.workers.dev^
 ||marblediscussion.com^
+||marblemoon.info^
 ||marblemoss.info^
 ||marginoboles.com^
 ||margueritenice.com^
@@ -32875,6 +32877,7 @@ zzzyk.com###Tinfo
 ||playfulcabin.pro^
 ||playfulglove.com^
 ||playfulharbor.info^
+||playfulpepper.com^
 ||playfulriver.com^
 ||playstats.v.duowan.com^
 ||plbs9k.icu^
@@ -32958,6 +32961,7 @@ zzzyk.com###Tinfo
 ||pop.billionuploads.com/ppp/$popup
 ||pop.wioau.com^$3p
 ||pop800.com^$third-party
+||popailhncb.icu^
 ||popinacmolpe.com^
 ||popmixradio.com^
 ||popplantation.com^
@@ -33666,6 +33670,7 @@ zzzyk.com###Tinfo
 ||rabbitbreath.com^
 ||rabbitcloud.info^
 ||rabbitplant.com^
+||rabbitpond.mobi^
 ||rabbitquartz.com^
 ||rabc1.iteye.com^
 ||rabuagc.cn^
@@ -33821,6 +33826,7 @@ zzzyk.com###Tinfo
 ||reliablepapaya.com^
 ||reliableparrot.biz^
 ||reliableparrot.tech^
+||reliableraven.pro^
 ||reluctance58.com^
 ||remainder22.com^
 ||remainder38.com^
@@ -34841,6 +34847,7 @@ zzzyk.com###Tinfo
 ||slinksuggestion.com^
 ||slipsolidly.com^
 ||slit.cn/slimages/
+||slm8e8bqh.com^
 ||slonlyuse.shop^
 ||slopesoap.com^
 ||slothaster.com^
@@ -34992,6 +34999,8 @@ zzzyk.com###Tinfo
 ||solidmeadow.biz^
 ||solidmeadow.org^
 ||solidsub.com^
+||solidvalley.me^
+||solidvalley.pro^
 ||solisnote.study^
 ||solitaire47.com^
 ||solosduetstrios.com^
@@ -36435,6 +36444,7 @@ zzzyk.com###Tinfo
 ||u55011.com^
 ||u62x055tr.com^
 ||u67qpnaexu.com^
+||u6gfrh3p5.com^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6yzoru6u.com^
@@ -37248,6 +37258,7 @@ zzzyk.com###Tinfo
 ||warlessstarved.com^
 ||warmafterthought.com^
 ||warmbird.mobi^
+||warmcoyote.com^
 ||warmflag.me^
 ||warmiris.com^
 ||warmlyanti.com^
