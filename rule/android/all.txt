@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-27 05:38:17
+! Last Modified: 2026-12-27 13:26:40
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -31759,8 +31759,10 @@ zzzyk.com###Tinfo
 ||nearinasmuch.com^
 ||nearlyfooeyminus.com^
 ||neatbadger.com^
+||neatbasket.info^
 ||neatbread.com^
 ||neatcosmos.com^
+||neatjacket.com^
 ||neatpiano.com^
 ||neatpine.com^
 ||neatrule.com^
@@ -33543,6 +33545,7 @@ zzzyk.com###Tinfo
 ||questionate.com^
 ||quge66.com/jdjd/
 ||quickangle.me^
+||quickflax.com^
 ||quicklyedit.com^
 ||quicksandear.com^
 ||quicktattoo.com^$domain=addictinggames.com|convertcase.net|coolmathgames.com|dailykos.com|danslescoulisses.com|deseret.com|eater.com|gamebanana.com|gameslantern.com|hayertv.com|icy-veins.com|knowyourmeme.com|prydwen.gg|sporcle.com|the-independent.com|wowhead.com|boredpanda.com|nj.com|theweathernetwork.com|wusa9.com|11alive.com|9news.com|kgw.com|denofgeek.com|ebaumsworld.com|weather.com|10tv.com|12news.com|13newsnow.com|13wmaz.com|arcwestmichigan.com|cbs19.tv|dailypassport.com|guideauto.com|historyfacts.com|kagstv.com|kare11.com|kcentv.com|khou.com|kiiitv.com|kvue.com|localmemphis.com|mediaite.com|myfoxzone.com|nbcsports.com|nightlife.ca|quizdaily.com|rocketcitynow.com|telemundoaustin.com|thv11.com|tonbarbier.com|wbir.com|wcnc.com|weareiowa.com|wfaa.com|wfmynews2.com|wgrz.com|wkyc.com|wltx.com|wnep.com|worddaily.com|wordgenius.com|wqad.com|wwltv.com
