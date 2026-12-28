@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-28 06:02:36
+! Last Modified: 2026-12-28 13:55:18
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -19323,6 +19323,7 @@ zzzyk.com###Tinfo
 ||1buu1.penyouw.com^
 ||1chtx8re2.com^
 ||1cimslrk3.com^
+||1ea6hxuvxo.com^
 ||1ehioxpqe.com^
 ||1f0l.top^
 ||1fp9k4zrm.com^
@@ -21426,6 +21427,7 @@ zzzyk.com###Tinfo
 ||aixifan.com/cms/*/w/1160/h/100
 ||aixifan.com/static/*/appGuide/
 ||aiyangedu.com/static/cpt/pubuliu.
+||aiyangquans8.cn^
 ||aiyidu.com/aiyidu/adver/
 ||aiyuke.com/position_js*_*_
 ||aizhan.com/images/img/apicn.
@@ -27431,6 +27433,7 @@ zzzyk.com###Tinfo
 ||gracefulpony.info^
 ||gracefulvalley.com^
 ||graduate59.com^
+||graduation34.com^
 ||grainmass.com^
 ||gralqithd.com^
 ||granbbkzs3.com^
@@ -30204,6 +30207,8 @@ zzzyk.com###Tinfo
 ||lakeletbothria.com^
 ||lakemoss.info^
 ||lakesecure.com^
+||lakewaterfall.mobi^
+||lakewaterfall.pro^
 ||lakjdskls.zhdchb.com^
 ||lalabaos1022.top^
 ||lalaping.com^
@@ -34435,6 +34440,7 @@ zzzyk.com###Tinfo
 ||sdvsv.com^
 ||sdzbcg.com/images/sdfhyl
 ||sdzhongke.cn^
+||sealbloom.com^
 ||sealine.youku.com^
 ||sealotus.info^
 ||seamlesssalon.com^
@@ -38453,6 +38459,7 @@ zzzyk.com###Tinfo
 ||youngbonnet.com^
 ||youngcrayon.me^
 ||youngdawn.com^
+||youngpencil.pro^
 ||youp05.com^
 ||youqunjx.com^$3p
 ||yourlifedream.com^
