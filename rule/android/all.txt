@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-29 00:13:24
+! Last Modified: 2026-12-29 09:43:13
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -21328,6 +21328,7 @@ zzzyk.com###Tinfo
 ||aggromiler.com^
 ||agileformer.com^
 ||agogo.tv/images//uploads/ad/
+||agonizingenthusiasm.com^
 ||agonyshark.com^
 ||agossuoeach.com^
 ||agreeablearch.com^
@@ -21718,6 +21719,7 @@ zzzyk.com###Tinfo
 ||anqv97upx.com^
 ||antdv.com/kaikeb
 ||antdv.com/yideng
+||antelopebranch.com^
 ||antelopespice.com^
 ||antheaceliacd.com^
 ||antiadblockcore.com^$third-party
@@ -22517,7 +22519,6 @@ zzzyk.com###Tinfo
 ||beewhispering.com^
 ||befitkersey.com^
 ||beginnerpancake.com^
-||begluctahua.com^
 ||begonia20.com^
 ||begreendiduce.cfd^
 ||beigekismat.com^
@@ -23367,6 +23368,7 @@ zzzyk.com###Tinfo
 ||carefulcoffee.info^
 ||carefulcoffee.org^
 ||carefuldolls.com^
+||carefulmeadow.info^
 ||carefulorchid.com^
 ||carefulpearl.com^
 ||carefultiger.com^
@@ -25044,6 +25046,7 @@ zzzyk.com###Tinfo
 ||dianying-1304791696.cos.ap-shanghai.myqcloud.com^
 ||dianyingim.com/statics/recommend/
 ||diaoyu123.com/cpro/show.js
+||diaulicpinguin.cyou^
 ||dibaiweiai.com^
 ||dicancele.fun^
 ||dicecandies.com^
@@ -25455,6 +25458,7 @@ zzzyk.com###Tinfo
 ||duier.top^
 ||duiwai.baidu.com^
 ||dukwznn0x.com^
+||dulcelykankie.com^
 ||dunanscastle.org^
 ||duo*.top/Runtime/js/psData.js
 ||duodada.com/Tpl/default/system.js
@@ -26745,6 +26749,8 @@ zzzyk.com###Tinfo
 ||frequentflesh.com^
 ||freshacceleronparalleldynamics.net^
 ||freshalpaca.com^
+||freshcheese.mobi^
+||freshcheese.pro^
 ||freshcoffee.info^
 ||freshcoffee.pro^
 ||freshet40.top^
@@ -26810,7 +26816,6 @@ zzzyk.com###Tinfo
 ||ftqn9wedv.com^
 ||ftrgpdecexhzto.com^
 ||fu9v9kac4f.com^
-||fudbonze.com^
 ||fuddledsospiro.com^
 ||fuelinspector.com^
 ||fuentekj.com^
@@ -27109,7 +27114,6 @@ zzzyk.com###Tinfo
 ||gentags.net^
 ||gentlecork.com^
 ||gentleplant.com^
-||gentrycheaper.com^
 ||geo.yahoo.com^
 ||geoparker.net^
 ||geotmt.com^$3p
@@ -27659,6 +27663,7 @@ zzzyk.com###Tinfo
 ||gumgo.cn^$3p
 ||gummy-debt.com^
 ||gun2v2neoo.com^
+||gundieembowed.com^
 ||gunmi.cn^$3p
 ||gunwale68.top^
 ||guoguoks.com/1.
@@ -29882,6 +29887,7 @@ zzzyk.com###Tinfo
 ||ke8me98qh.com^
 ||kebi1.top^
 ||ked61ojxow.com^
+||kedbowing.cyou^
 ||keenalto.com^
 ||keenlamp.com^
 ||keennight.com^
@@ -30195,6 +30201,7 @@ zzzyk.com###Tinfo
 ||l6h17ybxe.com^
 ||l7n5uc7at.com^
 ||l80ays.com^
+||l83ag8vxw.com^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
 ||l9moubljmc.com^
@@ -31254,7 +31261,6 @@ zzzyk.com###Tinfo
 ||mfs.mysteelcdn.com/group1/M00/16/70/rBL632fjcHKAUKSeAAE6mtwnW2Y118.jpg
 ||mfs.mysteelcdn.com/group1/M00/1B/12/rBL632frP-KAHreoAAGnyljyVAg027.jpg
 ||mfxyqh.cn^
-||mg.32r.com^
 ||mg.glwxw.net^
 ||mg.xhkvff.cn^
 ||mg.yunchong6.cn^
@@ -32461,6 +32467,7 @@ zzzyk.com###Tinfo
 ||oyksoft.com/assets/images/*.gif
 ||oyksoft.com/show/b.
 ||oysdzwzivk.com^
+||oystergrass.pro^
 ||oyxp.xyz^
 ||oyysbc.xyz^
 ||oyz61nhz8.com^
@@ -32815,6 +32822,7 @@ zzzyk.com###Tinfo
 ||piewifezeke.com^
 ||pigeonkit.com^
 ||pigeonsetc.com^
+||pikeletvaunts.com^
 ||pileevery.com^
 ||pilesteroidprogramming.com^
 ||pileugh.com^
@@ -32986,6 +32994,7 @@ zzzyk.com###Tinfo
 ||polyfill-js.cn^
 ||polygon.com/fetch/next/mural/
 ||polygon58.top^
+||pondsunset.com^
 ||poontown.net/visitScript/$script,third-party
 ||poorlylift.com^
 ||pop.billionuploads.com/ppp/$popup
@@ -33010,6 +33019,7 @@ zzzyk.com###Tinfo
 ||portiasaigon.com^
 ||pos.baidu.com^
 ||pos23t6jw.com^
+||posablebrawlie.com^
 ||poshentry.com^
 ||positiveankle.com^
 ||positivebonnet.info^
@@ -33056,7 +33066,6 @@ zzzyk.com###Tinfo
 ||practitioner23.com^
 ||prankubg.com^
 ||prdohgp.cn^
-||prebidpici.com^
 ||precisear.com^
 ||predictplate.com^
 ||predominantadmittancerustle.com^
@@ -33117,6 +33126,7 @@ zzzyk.com###Tinfo
 ||proginn.com/cms/10000/
 ||prognosiscoloredpractical.com^
 ||programmer-club.com.tw/images/uuu/
+||project1service.com^
 ||prologue23.com^
 ||promiseair.com^
 ||pronpic.org/52mp/index.php/adhandler/
@@ -34412,7 +34422,6 @@ zzzyk.com###Tinfo
 ||script-bd.baixing.net^
 ||script.wikia.nocookie.net/fandom-ae-assets/odyssey/ad-engine/$script,domain=fandom.com
 ||scriptcat.org/api/*/advertise?
-||scrivantath.com^
 ||scrivencaccias.com^
 ||scrollpushyfar.com^
 ||scrollservice.com^
@@ -34649,6 +34658,7 @@ zzzyk.com###Tinfo
 ||shinybanjo.pro^
 ||shinybloom.me^
 ||shinybook.mobi^
+||shinycreated.com^
 ||shinydawn.com^
 ||shinypond.com^
 ||shinysail.com^
@@ -34716,6 +34726,7 @@ zzzyk.com###Tinfo
 ||shzzzz.dftoutiao.com^
 ||siaembraid.com^
 ||siatenidantic.com^
+||sickice.com^
 ||sicknessbeggingnutty.com^
 ||sicksmash.com^
 ||sidetrades.com^
@@ -36616,7 +36627,6 @@ zzzyk.com###Tinfo
 ||unarmedindustry.com^
 ||unbecominghall.com^
 ||unboltsecole.com^
-||unburntbourses.com^
 ||uncodedsmoothy.com^
 ||uncommonpantry.com^
 ||uncoveredexpert.com^
@@ -37633,7 +37643,6 @@ zzzyk.com###Tinfo
 ||wrpsouf.cn^
 ||wrsy5mdrj1.com^
 ||wrth.cn^
-||wrybillacca.com^
 ||wsa1ov5uo.com^
 ||wsacjdg.cn^
 ||wsbjknoa.com^
@@ -38673,12 +38682,14 @@ zzzyk.com###Tinfo
 ||zacff.com^
 ||zahrvfbd*.xyz^
 ||zaiceyjjqq.com^
+||zaididingy.info^
 ||zailet.com^
 ||zaiyuanyqq.com^
 ||zakahbldr.com^
 ||zalwlz.icu^
 ||zanghaihua.org/js/
 ||zangtankqq.com^
+||zanjerogisant.com^
 ||zapasizzard.com^
 ||zaqlovh*.xyz^
 ||zas4hfcxr.com^
@@ -38927,6 +38938,7 @@ zzzyk.com###Tinfo
 ||zither89.com^
 ||ziwl05nrf1.com^
 ||ziyuanm.com/js/g11.js
+||zizitreboant.cyou^
 ||zj-yxw.com^
 ||zj5mqsb06x.com^
 ||zj7coeb5i.com^
