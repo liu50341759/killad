@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-31 13:58:17
+! Last Modified: 2026-12-31 22:18:37
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -21622,6 +21622,7 @@ zzzyk.com###Tinfo
 ||am3ydgq1h.com^
 ||amazingarch.org^
 ||amazingaster.com^
+||amazingbeam.biz^
 ||amazonaws.com.cn/static-documents/marketing/uda_banner_
 ||amazonaws.com/s?z=
 ||amazonaws.com^*/abb-msg.js$domain=hardocp.com
@@ -22316,6 +22317,8 @@ zzzyk.com###Tinfo
 ||balanceddesert.com^
 ||balancedgalaxy.com^
 ||balancedpasta.info^
+||balancedradish.biz^
+||balancedradish.org^
 ||balancedradish.pro^
 ||balancedrose.com^
 ||balancedtrail.pro^
@@ -22780,6 +22783,7 @@ zzzyk.com###Tinfo
 ||blog.xuite.net/_public/js/ysmad.js
 ||blogpeak.com^
 ||blogspot.com^*/s1600/drug.gif
+||bloomrock.info^
 ||bloomsend.com^
 ||blossomfx.cn^
 ||blossomrainbow.pro^
@@ -23497,6 +23501,7 @@ zzzyk.com###Tinfo
 ||cbjs.baidu.com^
 ||cboufsrelp.com^
 ||cbqh4uqmzm.com^
+||cbrbbe4dv.com^
 ||cbsi.com.cn/js/mlt.js
 ||cbu01.alicdn.com/img/ibank/2020/714/563/22725365417_967741881.jpg
 ||cc-316.cc^
@@ -24115,6 +24120,7 @@ zzzyk.com###Tinfo
 ||colorfulbonsai.com^
 ||colorfulcandle.info^
 ||colorfulpet.com^
+||colorfulrain.pro^
 ||colorfulsunset.com^
 ||coloringisland.com^
 ||coloroptimizer.com^
@@ -26563,6 +26569,7 @@ zzzyk.com###Tinfo
 ||financefear.com^
 ||findingmid.com/session/$domain=billboard.com
 ||findingmid.com^
+||finebagel.com^
 ||finebucket.info^
 ||finecereal.com^
 ||finecomet.biz^
@@ -27310,6 +27317,7 @@ zzzyk.com###Tinfo
 ||gl0r6d2uyy.com^
 ||gla3sr9r1m.com^
 ||glacier48.top^
+||gladeclover.com^
 ||gladeriver.pro^
 ||gladglen.com^
 ||gladlythattoady.com^
@@ -28697,6 +28705,7 @@ zzzyk.com###Tinfo
 ||i6nnwepgm.com^
 ||i7akpd1.xyz^
 ||i7bqmgn87.com^
+||i7ehpuusw.com^
 ||i7kawpnwhb.com^
 ||i7pnx0t.cn^
 ||i7xkqmhjw.com^
@@ -30418,11 +30427,13 @@ zzzyk.com###Tinfo
 ||lenovo.com.cn/cms/2018-07-20/201807201014498251793.png
 ||lenovo.com.cn/lenovo/bid?clientType=
 ||lensdump.com/i/*.gif$badfilter
+||leopardbirch.com^
 ||leopardmoss.com^
 ||leotard54.com^
 ||leparisien.fr/espace-securise/shield/read-article/*?fingerprint=
 ||leperedverges.rest^
 ||lepidpomps.com^
+||leqeitdrii.icu^
 ||lequipe.fr/v6/js/popinVideo.js$script
 ||lessonsnetwork.com^
 ||lestv1.icu^
@@ -31408,6 +31419,7 @@ zzzyk.com###Tinfo
 ||minixiazai.com/others/all_soft.js
 ||minixiazai.com/statics/js/soft/index.js
 ||miniye.xjts.cn^
+||minkspark.biz^
 ||minorcattle.com^
 ||minuteburst.com^
 ||minutes20.com^
@@ -34384,6 +34396,7 @@ zzzyk.com###Tinfo
 ||saladfuel.com^
 ||salmonearth.com^
 ||salmonfin.com^
+||salmonleaf.pro^
 ||salsacartel.com^
 ||saltsacademy.com^
 ||same*.stockstar.com^
@@ -35076,6 +35089,7 @@ zzzyk.com###Tinfo
 ||sofire.baidu.com^
 ||soft.mumayi.net/images/download.gif
 ||soft4fun.net/wp-content/themes/arthemia/js/common_footer_min.js
+||softazalea.com^
 ||softbrass.com^
 ||softlyacrossany.com^
 ||softlyextremely.com^
@@ -35201,6 +35215,7 @@ zzzyk.com###Tinfo
 ||sparkbeach.me^
 ||sparkgoal.com^
 ||sparklingshelf.com^
+||sparksea.info^
 ||sparksunset.org^
 ||sparoidgeneal.com^
 ||spathalwayward.com^
@@ -37961,6 +37976,7 @@ zzzyk.com###Tinfo
 ||xaogi.com^$domain=pronpic.org
 ||xav*.icu/base/js/other.js
 ||xazbts.com^
+||xb5lywbfg.com^
 ||xbam7box6.com^
 ||xbiqu5.com/12345678.
 ||xbiqu5.com/12345678.js
