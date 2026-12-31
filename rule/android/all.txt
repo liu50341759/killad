@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-31 22:18:37
+! Last Modified: 2027-01-01 07:24:08
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -2658,6 +2658,7 @@ $websocket,domain=wap.yushuwu.cloud
 /scripts^$subdocument,domain=auto.cz|autorevue.cz|maminka.cz|reflex.cz|blesk.cz|dama.cz|e15.cz|mojezdravi.cz|zeny.cz|zive.cz
 /scrollgg_index.js
 /sda/*$domain=chineseinla.com
+/sdk/ad/request$domain=oflgrjnqr.cc
 /sdk/v1/dd.interstitial.$script,domain=xhamster.com|xhamster1.desi|xhamster2.com|xhamster3.com|xhamster19.com|xhaccess.com|xhopen.com|xhbig.com|xhvid.com|xhtotal.com|xhofficial.com|xhspot.com|megaxh.com|xhwebsite.com
 /sdk/v1/dd.master.spot.$script,domain=xhamster.com|xhamster1.desi|xhamster2.com|xhamster3.com|xhamster19.com|xhaccess.com|xhopen.com|xhbig.com|xhvid.com|xhtotal.com|xhofficial.com|xhspot.com|megaxh.com|xhwebsite.com
 /secretmine_out.js
@@ -21886,7 +21887,6 @@ zzzyk.com###Tinfo
 ||archeusdungs.com^
 ||archswimming.com^
 ||arclet.net^
-||arctoidvolumed.com^
 ||areekwiney.com^
 ||aretteauxil.qpon^
 ||areyoutherenow.com^
@@ -24326,6 +24326,7 @@ zzzyk.com###Tinfo
 ||cosecant36.com^
 ||cosiskkm.com^
 ||cosmicsculptor.com^
+||cosmosdawn.org^
 ||cosmosjackson.com^
 ||cosmosmountain.com^
 ||cosmosstorm.pro^
@@ -25457,6 +25458,7 @@ zzzyk.com###Tinfo
 ||drollwharf.com^
 ||drstickyfingers.com/Webservices/jsParseLinks.aspx$script,third-party
 ||drstickyfingers.com/visitScript/$script,third-party
+||druggepoller.com^
 ||drvsky.com/js/jolimark.gif
 ||drydrum.com^
 ||ds.ruanwengfa.com^
@@ -25782,7 +25784,6 @@ zzzyk.com###Tinfo
 ||eejwvwoo.xyz^
 ||eekcelebrate.com^
 ||eekknightsoon.com^
-||eelpoutsparked.com^
 ||eepw.com.cn/event/action/rightbd/microchip*.js
 ||eepw.com.cn/pub/js/TopFullScreen.js
 ||eers0cy.com^
@@ -26211,6 +26212,7 @@ zzzyk.com###Tinfo
 ||excidesparers.com^
 ||excitedazalea.com^
 ||excitedcanoe.com^
+||excitedcello.pro^
 ||excitedfarm.com^
 ||excitedloaf.com^
 ||excitedriver.pro^
@@ -26309,6 +26311,7 @@ zzzyk.com###Tinfo
 ||fableport.quest^
 ||fabricforrel.com^
 ||fabster.com/autoplay.mp4^$domain=aupetitparieur.com|meilleurpronostic.fr
+||fabulousbasket.com^
 ||fabulousbooking.com^
 ||fabulousbreeze.com^
 ||fabulousbridge.com^
@@ -27037,6 +27040,7 @@ zzzyk.com###Tinfo
 ||gadzooksrudely.com^$script,domain=deadline.com
 ||gadzooksrudely.com^$script,domain=nemzetisport.hu
 ||gadzooksrudely.com^$script,domain=puckpedia.com
+||gagedtipsily.com^
 ||gaggedtetrode.com^
 ||gaglxx.com/5_
 ||gahfinallytame.com^
@@ -27537,6 +27541,7 @@ zzzyk.com###Tinfo
 ||gratefuldonut.me^
 ||gratefulfinch.com^
 ||gratefulhill.biz^
+||gratefullime.info^
 ||gratefulmeadow.info^
 ||gravitygive.com^
 ||gravitykick.com^
@@ -29962,6 +29967,8 @@ zzzyk.com###Tinfo
 ||ked61ojxow.com^
 ||kedbowing.cyou^
 ||keenalto.com^
+||keencocoa.mobi^
+||keencocoa.pro^
 ||keenlamp.com^
 ||keennight.com^
 ||keenporch.org^
@@ -30507,7 +30514,6 @@ zzzyk.com###Tinfo
 ||libraryvalue.com^
 ||licai18.com/henyepweb/
 ||licai18.com/pic/article/*.gif
-||lichtsplaters.com^
 ||lichunxiao.cn^
 ||liebaovip.com^
 ||lien-torrent.com/eticilbup/$image,subdocument,script
@@ -31059,6 +31065,7 @@ zzzyk.com###Tinfo
 ||magedu.com/wp-content/uploads/*/xwzx
 ||maggielimper.com^
 ||magicalanswer.com^
+||magicalbonnet.pro^
 ||magicalcarrot.com^
 ||magicalcocoa.com^
 ||magicalfern.info^
@@ -31190,6 +31197,7 @@ zzzyk.com###Tinfo
 ||mathematics34.com^
 ||maturebelt.com^
 ||matwbp.iask.sina.com.cn^
+||mauristzendic.click^
 ||mavrtracktor.com^
 ||maxcruisers.com^
 ||maxthonimg.com/v6/festival/
@@ -31515,6 +31523,7 @@ zzzyk.com###Tinfo
 ||modernanise.pro^
 ||moderndish.me^
 ||modernmoth.com^
+||moderntomato.pro^
 ||modestblock.com^
 ||modesthill.info^
 ||modestrabbit.com^
@@ -32177,7 +32186,6 @@ zzzyk.com###Tinfo
 ||nutaku.net^
 ||nutritiousbean.com^
 ||nuucmzuc.com^
-||nuvorel.xyz^
 ||nv0cl4nnq.com^
 ||nvb0nqwjif.com^
 ||nvbrfj.icu^
@@ -33643,6 +33651,7 @@ zzzyk.com###Tinfo
 ||qsptv.net/tpl/newstyle/js/pv.js
 ||qstzar.cn^
 ||qt4wieces3.com^
+||qtcqacxq.cc^
 ||qtd95fj.online^
 ||qtevriko.com^
 ||qtienly.top^
@@ -34231,7 +34240,6 @@ zzzyk.com###Tinfo
 ||rte.fuoo1.top^
 ||rthijnsymshxxi.com^
 ||rtip4abjv3.com^
-||rtisuitly.com^
 ||rtjmln.xyz^
 ||rtmark.net^
 ||rtsdfw44.com^
@@ -34689,7 +34697,6 @@ zzzyk.com###Tinfo
 ||shalakobiarchy.com^
 ||shallowart.com^
 ||shallowblade.com^
-||shameful-farm.com^
 ||shamerain.com^
 ||shampoo54.top^
 ||shandian.biz/wp-content/themes/inove/js/comment.js
@@ -35001,6 +35008,7 @@ zzzyk.com###Tinfo
 ||smartclip.net/select$xmlhttprequest,rewrite=abp-resource:blank-html,domain=n-tv.de|gala.de|essen-und-trinken.de|brigitte.de|eltern.de
 ||smartmail.cyou^
 ||smartmuchang.com^
+||smartrecoedge.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -35537,6 +35545,7 @@ zzzyk.com###Tinfo
 ||strongcork.com^
 ||strongercity.com^
 ||stronglark.com^
+||strongpapaya.org^
 ||strongpasta.com^
 ||studycooking.com^
 ||studyingiodineproposal.com^
@@ -35704,6 +35713,7 @@ zzzyk.com###Tinfo
 ||synopsis95.com^
 ||synthesizescarecrow.com^
 ||syr66.com.cn^
+||syrinxyank.com^
 ||syseen.com/content/uploadfile/*/hongbao.png
 ||sysin.org/img/promotion-
 ||sytclsb.cyou^
@@ -38464,7 +38474,6 @@ zzzyk.com###Tinfo
 ||yetcdn.com^
 ||yetyippee.com^
 ||yeyemo4.com^$3p,image
-||yeyou.com/2013/new/yeyou-float-window.js
 ||yezi.cn/_ad/
 ||yfhtbdn.com^
 ||yfmwnkd1ti.com^
@@ -38963,6 +38972,7 @@ zzzyk.com###Tinfo
 ||zglmvz.xyz^
 ||zglww.net/jsnew/pfkf.js
 ||zgm1.com^
+||zgqqdllqu.cc^
 ||zgqsc3shr.com^
 ||zgttfnkcztzpjc.com^
 ||zguqxf.xyz^
