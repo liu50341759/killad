@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2026-12-31 07:29:06
+! Last Modified: 2026-12-31 13:58:17
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -22583,6 +22583,7 @@ zzzyk.com###Tinfo
 ||besmeargleor.com^
 ||bespokesandals.com^
 ||bestangle.me^
+||bestborder.biz^
 ||bestboundary.com^
 ||bestdahlia.com^
 ||beste1.icu^
@@ -24603,6 +24604,7 @@ zzzyk.com###Tinfo
 ||cyclingweekly.com^$csp=script-src-attr 'none'
 ||cyclonebamboo.com^
 ||cyclonebreeze.me^
+||cyclonecactus.com^
 ||cycloneforest.info^
 ||cyclonesand.com^
 ||cyclopsdial.com^
@@ -31331,6 +31333,7 @@ zzzyk.com###Tinfo
 ||mg.yunchong6.cn^
 ||mg.zgcqxjzny.cn^
 ||mg0pfou5o.com^
+||mg2pevzr4.com^
 ||mgfikuktpi.com^
 ||mgivkqk.cn^
 ||mgky6yjwq.com^
@@ -34131,6 +34134,7 @@ zzzyk.com###Tinfo
 ||roadwalks.com^
 ||roamhousing.com^
 ||robinorchid.com^
+||robinspring.com^
 ||robotgarages.com^
 ||robustbass.com^
 ||robustbike.mobi^
@@ -35239,6 +35243,7 @@ zzzyk.com###Tinfo
 ||spl.ztvx8.com^$3p
 ||splendidanise.com^
 ||splendidaspen.com^
+||splendidcello.info^
 ||splendidraven.org^
 ||splendidstone.com^
 ||splendidwave.com^
@@ -37948,6 +37953,7 @@ zzzyk.com###Tinfo
 ||x8s007rgs.com^
 ||x8wyxfxul.com^
 ||x94pjnejo.com^
+||x9flmz1gp.com^
 ||xahycw.com^
 ||xajlxv.icu^
 ||xanimu.com/*.php$domain=xanimu.com
@@ -38140,6 +38146,7 @@ zzzyk.com###Tinfo
 ||xjzyhp.xyz^
 ||xkbinj.xyz^
 ||xkblzuz.com^
+||xkfrhal.com^
 ||xkmwxwy.cn^
 ||xkp30u4pxh.com^
 ||xkqit.com^
