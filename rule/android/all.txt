@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2027-01-01 14:27:10
+! Last Modified: 2027-01-02 03:43:08
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -21841,6 +21841,7 @@ zzzyk.com###Tinfo
 ||apk-01.oss-cn-beijing.aliyuncs.com/dp/
 ||apk.qqvv88.com^
 ||apk.tw/static/js/showpic.js
+||apkmotzux.com^
 ||apmcx60sm5.com^
 ||app-g.39.net/NNN/
 ||app-measurement.com^
@@ -26326,6 +26327,7 @@ zzzyk.com###Tinfo
 ||fabulousclover.com^
 ||fabulouskite.pro^
 ||fabulouskoala.com^
+||fabulouspotato.org^
 ||facebook.com/*/instream/vast.xml?*&pageurl=http*.4gtv.tv$script,xhr,other,redirect=noopvast-2.0
 ||facebook.com/tr$third-party
 ||facebook.com/v2.6/plugins/video.$domain=storm.mg
@@ -27550,6 +27552,7 @@ zzzyk.com###Tinfo
 ||gratefulhill.biz^
 ||gratefullime.info^
 ||gratefulmeadow.info^
+||gratefulscarf.info^
 ||gravitygive.com^
 ||gravitykick.com^
 ||grayoranges.com^
@@ -29349,6 +29352,7 @@ zzzyk.com###Tinfo
 ||j7ifivzy.icu^
 ||j7kuo30qtn.com^
 ||j7kv55pr70.com^
+||j7yfj0pn6.com^
 ||j85izots6.com^
 ||j8n60aooj.com^
 ||ja*.gamersky.com^
@@ -30588,6 +30592,7 @@ zzzyk.com###Tinfo
 ||linuxidc.com/linuxfile/linux$script
 ||linuxidc.com/linuxfile/list
 ||linyongming.top^
+||liondesert.com^
 ||liquidateliar.com^
 ||lirdawkin.com^
 ||lishuaibin.cn^
@@ -32007,8 +32012,10 @@ zzzyk.com###Tinfo
 ||nhnehvef.icu^
 ||nhpwwd.cn^
 ||nhscv.cn^
+||nhu33dnzd.com^
 ||nhuk707eex.com^
 ||nhwqjyn.icu^
+||nhxtomb39.com^
 ||nhyvhmvw.com^
 ||niangaoxiansheng.com^
 ||nicefollows.com^
@@ -32624,6 +32631,7 @@ zzzyk.com###Tinfo
 ||p78vz5tcho.com^
 ||p7kgoxrho.com^
 ||p7w3bmhmns.com^
+||p86ynzme7.com^
 ||p8u.hinet.net^
 ||p8v8ww8rs.com^
 ||p99c3kwxg.com^
@@ -34217,6 +34225,7 @@ zzzyk.com###Tinfo
 ||rppihz.xyz^
 ||rpvkpz.icu^
 ||rpyor0k.xyz^
+||rqauqnr.com^
 ||rqilioakof.icu^
 ||rqq.co/Webservices/jsParseLinks.aspx$script,third-party
 ||rqq.co/visitScript/$script,third-party
@@ -36169,6 +36178,7 @@ zzzyk.com###Tinfo
 ||tkpenntaispfdm.com^
 ||tkqwurl.icu^
 ||tkvfayv59.com^
+||tkwb4poq9.com^
 ||tl86tv.com/52
 ||tl9q49ffi.com^
 ||tlanyan.pp.ua/wp-content/uploads/meomiao.png
