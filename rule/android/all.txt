@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2027-01-01 07:24:08
+! Last Modified: 2027-01-01 14:27:10
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -19218,6 +19218,7 @@ zzzyk.com###Tinfo
 ||141.105.69.88/eticilbup/$image,subdocument,script
 ||141h.com/data/attachment/noblock/cf/
 ||148a0hqnen.com^
+||151hu9et2.com^
 ||151xrobgqz.com^
 ||154.22.214.2^
 ||154.7.80.158^
@@ -22076,6 +22077,7 @@ zzzyk.com###Tinfo
 ||awcecrod.com^
 ||awdc6.com^
 ||awej1m7rwu.com^
+||awesomeagate.pro^
 ||awesomedahlia.com^
 ||awesomegarden.mobi^
 ||awesomemusic.org^
@@ -23102,6 +23104,7 @@ zzzyk.com###Tinfo
 ||bubblygalaxy.com^
 ||bubblygrain.biz^
 ||bubblyharbor.com^
+||bubblymouse.com^
 ||bubblynest.biz^
 ||bubblynest.info^
 ||bubblynest.mobi^
@@ -24263,6 +24266,7 @@ zzzyk.com###Tinfo
 ||controlcola.com^
 ||controlhall.com^
 ||controlswim.com^
+||convenient74.com^
 ||convergent16.top^
 ||convertbatch.com^
 ||cooingcoal.com^
@@ -24967,6 +24971,7 @@ zzzyk.com###Tinfo
 ||deeterno.cn^
 ||defeatedbadge.com^
 ||defensevest.com^
+||defmsixrof.icu^
 ||defrostgauntlet.com^
 ||degeneratebasket.com^
 ||degjidp.icu^
@@ -26681,6 +26686,7 @@ zzzyk.com###Tinfo
 ||fly0g99vw.com^
 ||flystranger.com^
 ||flyzy2005.com/wp-content/*/bandwagonhost-top.
+||fmcyjkx.com^
 ||fmgmh.com/template/wap/default/js/lunbo.js
 ||fmhua.com/template/*/images/g_js/*.html
 ||fmkipgm.icu^
@@ -26968,6 +26974,7 @@ zzzyk.com###Tinfo
 ||fxjs.2541.com^
 ||fxnmjb.xyz^
 ||fxsc6.net/js/
+||fxuota966.com^
 ||fxxrllt.com^
 ||fxxz.com/skin/know/all.js
 ||fy14.cn^
@@ -31351,7 +31358,6 @@ zzzyk.com###Tinfo
 ||mg.xhkvff.cn^
 ||mg.yunchong6.cn^
 ||mg.zgcqxjzny.cn^
-||mg0pfou5o.com^
 ||mg2pevzr4.com^
 ||mgfikuktpi.com^
 ||mgivkqk.cn^
@@ -33128,6 +33134,8 @@ zzzyk.com###Tinfo
 ||positivepond.com^
 ||possibleboats.com^
 ||possiblepencil.com^
+||possumcloud.pro^
+||possumheath.com^
 ||possumleaf.com^
 ||poster.weather.com.cn^
 ||postimg.cc^*-960x60.
@@ -35506,6 +35514,7 @@ zzzyk.com###Tinfo
 ||stonechin.com^
 ||stonepeak.me^
 ||stonepole.com^
+||stonetrail.pro^
 ||stonewillow.biz^
 ||stoothchapon.com^
 ||stopadblock.org/adblocker-deaktivieren$subdocument
@@ -37021,7 +37030,6 @@ zzzyk.com###Tinfo
 ||vcydyzd.icu^
 ||vcz9kuhac.com^
 ||vd.7vid.net^
-||vd09de2i0.com^
 ||vdfgjn.icu^
 ||vdianying.cc/img/youhuiquan250.gif
 ||vdianying.cc/wp-content/plugins/wp-adblock-dedect/
