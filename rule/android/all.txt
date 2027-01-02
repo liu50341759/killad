@@ -1,6 +1,6 @@
 [KillAd Android]
 ! Title: all.txt
-! Last Modified: 2027-01-02 13:49:29
+! Last Modified: 2027-01-02 21:27:25
 ! Homepage: https://github.com/YOUR_GITHUB_USERNAME/killad
 ! Description: Optimized AdGuard Android China filter
 
@@ -19253,6 +19253,7 @@ zzzyk.com###Tinfo
 ||169v9l59i.com^
 ||16m.cc^$3p
 ||16mzw9gff.com^
+||16semiaoym.com^
 ||16sucai.com/ads/
 ||16sucai.com/images/*0
 ||16xxq8lb4g.com^
@@ -20059,6 +20060,7 @@ zzzyk.com###Tinfo
 ||5588.tv/js/piaofuImg.js
 ||55kp.app/aini.
 ||55nw8b63i.com^
+||55rkctdqnl.com^
 ||55sky.com/js/diecuo/
 ||55zzz.cn^
 ||56ads.com/js/main.js
@@ -21962,6 +21964,7 @@ zzzyk.com###Tinfo
 ||asterdrizzle.org^
 ||astermountain.com^
 ||asterrainstorm.info^
+||asterrainstorm.pro^
 ||asterspace.biz^
 ||asterspace.pro^
 ||astonishingfood.com^
@@ -22865,6 +22868,7 @@ zzzyk.com###Tinfo
 ||boilingcredit.com^
 ||boilingmadsoup.com^
 ||bolasarpen.com^
+||boldbanjo.info^
 ||boldbanjo.pro^
 ||boldbars.com^
 ||boldbird.info^
@@ -22932,6 +22936,7 @@ zzzyk.com###Tinfo
 ||bouncymango.com^
 ||bouncyproperty.com^
 ||bouncyridge.com^
+||bouncywater.com^
 ||boundarybusiness.com^
 ||boundlessargument.com^
 ||boundlessbrake.com^
@@ -24574,6 +24579,7 @@ zzzyk.com###Tinfo
 ||curiousjeans.com^
 ||curiouskayak.com^
 ||curiousmetal.com^
+||curioussphere.pro^
 ||curioussuccess.com^
 ||curl.islandglade.biz^
 ||curlycannon.com^
@@ -25397,6 +25403,7 @@ zzzyk.com###Tinfo
 ||douyucdn.cn/front-publish/live-master/js/room/IconCardAd_
 ||douyucdn.cn/japi/sign/web/getinfo
 ||doveridge.biz^
+||dovespace.info^
 ||doviz.com$csp=script-src-attr 'none'
 ||down.admin5.com/z/
 ||downhot.com/Res/js/arc.js
@@ -25685,6 +25692,7 @@ zzzyk.com###Tinfo
 ||earnbaht.com^
 ||eartabunseely.com^
 ||earthlybuzz.com^
+||earthsnowflake.info^
 ||earthups.com^
 ||earthyfarm.com^
 ||easingraphany.com^
@@ -26390,6 +26398,7 @@ zzzyk.com###Tinfo
 ||fancycolorlist.net^
 ||fancydsp.com^
 ||fancydune.com^
+||fancyhelmet.com^
 ||fancyotter.info^
 ||fancyotter.me^
 ||fancyriver.me^
@@ -27043,7 +27052,6 @@ zzzyk.com###Tinfo
 ||g64njjhyh.com^
 ||g66ryy88z.com^
 ||g6f0w30cze.com^
-||g6ird1tez2.com^
 ||g6x2uvza37.com^
 ||g7htk7ls7.com^
 ||g86a0qbf1h.com^
@@ -28891,6 +28899,7 @@ zzzyk.com###Tinfo
 ||ijgbuj.xyz^
 ||ijinshan.com/images/gk/game
 ||ijkmafsf.xyz^
+||ik01duhp02.com^
 ||ik123.com/js/dd.js
 ||ikafan.com/js/novel.js
 ||ikafan.com/upload/image/iqiyi_
@@ -29998,6 +30007,7 @@ zzzyk.com###Tinfo
 ||keencocoa.pro^
 ||keenlamp.com^
 ||keennight.com^
+||keenpear.com^
 ||keenporch.org^
 ||keenquill.com^
 ||keenriver.me^
@@ -33152,6 +33162,7 @@ zzzyk.com###Tinfo
 ||positivebonnet.info^
 ||positivebonnet.org^
 ||positivebrook.com^
+||positivebucket.info^
 ||positivecello.com^
 ||positivefarm.me^
 ||positivehill.org^
@@ -33163,6 +33174,7 @@ zzzyk.com###Tinfo
 ||possumcloud.pro^
 ||possumheath.com^
 ||possumleaf.com^
+||possumpeak.com^
 ||poster.weather.com.cn^
 ||postimg.cc^*-960x60.
 ||postserviceuk.com^
@@ -34412,6 +34424,7 @@ zzzyk.com###Tinfo
 ||s6cfki4v4.com^
 ||s6ctxsmoaj.com^
 ||s6in.cc^
+||s6jjsr6ou4.com^
 ||s6ujh3ynv.com^
 ||s7tu.com/images/*.gif
 ||s8.pw^$3p
@@ -35130,7 +35143,6 @@ zzzyk.com###Tinfo
 ||socksince.com^
 ||sodu2020.com/js/ppc.js
 ||soduso.com/js/4
-||soduso.com/js/sat.js
 ||soduso.com/js/so.js
 ||sofire.baidu.com^
 ||soft.mumayi.net/images/download.gif
@@ -36113,6 +36125,7 @@ zzzyk.com###Tinfo
 ||ticklesign.com^
 ||tide-marble-cdn-66.workers.dev^
 ||tidybike.com^
+||tidybubble.com^
 ||tidycamel.com^
 ||tidymitten.com^
 ||tidytomato.com^
@@ -36631,6 +36644,7 @@ zzzyk.com###Tinfo
 ||u16d4beu5.com^
 ||u1aczgx9so.com^
 ||u1g98fo6b.com^
+||u1s5lj1fj2.com^
 ||u1x6vx7psj.com^
 ||u22011.com^
 ||u22066.com^
@@ -37975,6 +37989,7 @@ zzzyk.com###Tinfo
 ||wxddid.cn^
 ||wxdqgmr.cn^
 ||wxfdmri.xyz^
+||wxgjplyvmj.com^
 ||wxikfd89f.com^
 ||wxl0gfw.icu^
 ||wxylxfmqd.com^
@@ -39281,6 +39296,7 @@ zzzyk.com###Tinfo
 ||zzpzero.com^
 ||zzqrr.com^
 ||zzrjdp.xyz^
+||zzs0m102e2.com^
 ||zzsky.com/images/a_d_
 ||zztongyun.com/static/js/sh.
 ||zztongyun.com/static/js/sh.min.js
